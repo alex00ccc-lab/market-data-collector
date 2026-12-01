@@ -1,0 +1,92 @@
+{
+  "symbol": "SCHD",
+  "date": "2026-12-01",
+  "close": 35.56,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 35.37,
+    "ma10": 34.94,
+    "ma20": 35.36,
+    "ma60": 34.42,
+    "alignment": "mixed"
+  },
+  "rsi": {
+    "value": 47.1,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": 0.1189,
+    "dea": 0.098,
+    "histogram": 0.0418,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 63.3,
+    "d": 54.4,
+    "j": 81.1,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 36.61,
+    "middle": 35.36,
+    "lower": 34.11,
+    "bandwidth": 7.1,
+    "position": 0.58,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 0.0,
+    "signal": "shrink"
+  },
+  "fibonacci": {
+    "high": 36.38,
+    "low": 32.36,
+    "0.0%": 36.38,
+    "23.6%": 35.43,
+    "38.2%": 34.84,
+    "50.0%": 34.37,
+    "61.8%": 33.9,
+    "78.6%": 33.22,
+    "100.0%": 32.36
+  },
+  "trend_strength": "震荡",
+  "supports": [
+    32.53,
+    33.94,
+    35.17
+  ],
+  "resistances": [
+    35.08,
+    36.12,
+    36.21
+  ],
+  "risk_flags": [
+    "缩量警示"
+  ],
+  "frame": {
+    "avg_dollar_volume": 904335999.3,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 1,
+    "neutral": 4,
+    "bearish": 0,
+    "overall": "neutral",
+    "five_q": {
+      "trend": "neutral",
+      "position": "neutral",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "neutral"
+    }
+  },
+  "vwap": {
+    "intraday": 33.9642,
+    "avwap_60d": 34.6971,
+    "anchor_idx": 76,
+    "anchor_date": "2026-09-30"
+  }
+}

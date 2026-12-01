@@ -1,74 +1,80 @@
 {
   "^VIX": {
     "name": "VIX 恐慌指数",
-    "price": 21.96,
-    "date": "2026-11-30",
-    "change_pct": -7.77
+    "price": 21.02,
+    "date": "2026-12-01",
+    "change_pct": -4.28
   },
   "^TNX": {
     "name": "10年期美债收益率",
-    "price": 4.92,
-    "date": "2026-11-30",
-    "change_pct": -0.26
+    "price": 4.99,
+    "date": "2026-12-01",
+    "change_pct": 1.44
   },
   "^TYX": {
     "name": "30年期美债收益率",
-    "price": 5.3,
-    "date": "2026-11-30",
-    "change_pct": -0.45
+    "price": 5.37,
+    "date": "2026-12-01",
+    "change_pct": 1.32
   },
   "^IRX": {
     "name": "13周国库券收益率",
-    "price": 4.15,
-    "date": "2026-11-30",
-    "change_pct": -0.14
+    "price": 4.21,
+    "date": "2026-12-01",
+    "change_pct": 1.45
   },
   "^FVX": {
     "name": "5年期美债收益率",
-    "price": 4.76,
-    "date": "2026-11-30",
-    "change_pct": 0.21
+    "price": 4.82,
+    "date": "2026-12-01",
+    "change_pct": 1.32
   },
   "^SOX": {
     "name": "费城半导体指数SOX",
-    "price": 9438.71,
-    "date": "2026-11-30",
-    "change_pct": 2.74
+    "price": 9557.99,
+    "date": "2026-12-01",
+    "change_pct": 1.26
   },
   "^IXIC": {
     "name": "纳斯达克综合指数",
-    "price": 24479.21,
-    "date": "2026-11-30",
-    "change_pct": 1.45
+    "price": 24503.69,
+    "date": "2026-12-01",
+    "change_pct": 0.1
   },
   "^KS11": {
     "name": "韩国KOSPI指数",
-    "price": 4915.68,
-    "date": "2026-11-27",
-    "change_pct": 4.34
+    "price": 5284.58,
+    "date": "2026-12-01",
+    "change_pct": 1.21
   },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 88.13,
-    "date": "2026-11-30",
-    "change_pct": -7.66
+    "price": 91.21,
+    "date": "2026-12-01",
+    "change_pct": -4.65
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 104.44,
-    "date": "2026-11-30",
-    "change_pct": 0.41
+    "price": 104.41,
+    "date": "2026-12-01",
+    "change_pct": 0.02
+  },
+  "000001.SS": {
+    "name": "上证指数",
+    "price": 3653.22,
+    "date": "2026-12-01",
+    "change_pct": -0.58
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22694.77,
-    "date": "2026-11-27",
-    "change_pct": 2.11
+    "price": 22800.89,
+    "date": "2026-12-01",
+    "change_pct": -0.44
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 58711.11,
-    "date": "2026-11-27",
-    "change_pct": 2.11
+    "price": 60355.85,
+    "date": "2026-12-01",
+    "change_pct": 0.47
   }
 }
