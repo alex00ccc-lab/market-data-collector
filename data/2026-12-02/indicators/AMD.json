@@ -1,0 +1,92 @@
+{
+  "symbol": "AMD",
+  "date": "2026-12-01",
+  "close": 463.7,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 427.06,
+    "ma10": 453.59,
+    "ma20": 478.12,
+    "ma60": 538.17,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 43.8,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": -27.427,
+    "dea": -21.3566,
+    "histogram": -12.1408,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 50.2,
+    "d": 50.1,
+    "j": 50.4,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 579.71,
+    "middle": 478.12,
+    "lower": 376.53,
+    "bandwidth": 42.5,
+    "position": 0.43,
+    "signal": "below_middle"
+  },
+  "volume": {
+    "ratio": 0.7,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 658.52,
+    "low": 370.4,
+    "0.0%": 658.52,
+    "23.6%": 590.52,
+    "38.2%": 548.46,
+    "50.0%": 514.46,
+    "61.8%": 480.46,
+    "78.6%": 432.06,
+    "100.0%": 370.4
+  },
+  "trend_strength": "空头",
+  "supports": [
+    404.4,
+    507.93,
+    607.57
+  ],
+  "resistances": [
+    578.44,
+    585.3,
+    649.42
+  ],
+  "risk_flags": [
+    "跌破MA20"
+  ],
+  "frame": {
+    "avg_dollar_volume": 22283362007.25,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 1,
+    "neutral": 1,
+    "bearish": 3,
+    "overall": "mildly_bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bullish",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 510.7444,
+    "avwap_60d": 477.7809,
+    "anchor_idx": 82,
+    "anchor_date": "2026-11-05"
+  }
+}
