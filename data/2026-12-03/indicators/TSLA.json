@@ -1,0 +1,92 @@
+{
+  "symbol": "TSLA",
+  "date": "2026-12-02",
+  "close": 424.59,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 408.58,
+    "ma10": 391.7,
+    "ma20": 385.01,
+    "ma60": 378.19,
+    "alignment": "bullish"
+  },
+  "rsi": {
+    "value": 60.8,
+    "signal": "bullish"
+  },
+  "macd": {
+    "diff": 8.5812,
+    "dea": 2.0228,
+    "histogram": 13.1168,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 65.4,
+    "d": 55.1,
+    "j": 85.8,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 426.52,
+    "middle": 385.01,
+    "lower": 343.51,
+    "bandwidth": 21.6,
+    "position": 0.98,
+    "signal": "upper_band"
+  },
+  "volume": {
+    "ratio": 0.8,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 427.86,
+    "low": 338.15,
+    "0.0%": 427.86,
+    "23.6%": 406.69,
+    "38.2%": 393.59,
+    "50.0%": 383.0,
+    "61.8%": 372.42,
+    "78.6%": 357.35,
+    "100.0%": 338.15
+  },
+  "trend_strength": "多头",
+  "supports": [
+    343.69,
+    345.82,
+    354.72
+  ],
+  "resistances": [
+    382.7,
+    397.45,
+    407.46
+  ],
+  "risk_flags": [
+    "触及布林上轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 13573423834.41,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 3,
+    "neutral": 1,
+    "bearish": 1,
+    "overall": "mildly_bullish",
+    "five_q": {
+      "trend": "bullish",
+      "position": "bearish",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 370.6331,
+    "avwap_60d": 381.8041,
+    "anchor_idx": 101,
+    "anchor_date": "2026-11-05"
+  }
+}

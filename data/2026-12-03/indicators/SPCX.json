@@ -1,0 +1,90 @@
+{
+  "symbol": "SPCX",
+  "date": "2026-12-02",
+  "close": 139.87,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 135.26,
+    "ma10": 134.52,
+    "ma20": 136.1,
+    "ma60": 146.13,
+    "alignment": "mixed"
+  },
+  "rsi": {
+    "value": 50.1,
+    "signal": "bullish"
+  },
+  "macd": {
+    "diff": -2.3959,
+    "dea": -3.2933,
+    "histogram": 1.7948,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 59.5,
+    "d": 53.2,
+    "j": 72.1,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 147.57,
+    "middle": 136.1,
+    "lower": 124.64,
+    "bandwidth": 16.8,
+    "position": 0.66,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 0.6,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 176.42,
+    "low": 112.93,
+    "0.0%": 176.42,
+    "23.6%": 161.44,
+    "38.2%": 152.17,
+    "50.0%": 144.67,
+    "61.8%": 137.18,
+    "78.6%": 126.52,
+    "100.0%": 112.93
+  },
+  "trend_strength": "震荡",
+  "supports": [
+    123.62,
+    125.81,
+    145.47
+  ],
+  "resistances": [
+    143.09,
+    143.5,
+    159.31
+  ],
+  "risk_flags": [],
+  "frame": {
+    "avg_dollar_volume": 13898294327.76,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 2,
+    "neutral": 3,
+    "bearish": 0,
+    "overall": "neutral",
+    "five_q": {
+      "trend": "neutral",
+      "position": "neutral",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 139.9592,
+    "avwap_60d": 135.1081,
+    "anchor_idx": 81,
+    "anchor_date": "2026-11-05"
+  }
+}
