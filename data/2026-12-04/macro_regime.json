@@ -15,7 +15,7 @@
         "BAMLH0A0HYM2": {
           "value": 3.48,
           "light": "🟢",
-          "trend": "widening",
+          "trend": "stable",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
         }
       },
@@ -64,5 +64,5 @@
     "Brent": 90.71
   },
   "source": "fred",
-  "timestamp": "2026-12-04T21:08:35.585641+08:00"
+  "timestamp": "2026-12-05T01:46:04.144086+08:00"
 }
