@@ -43,7 +43,7 @@
     "high": 430.5,
     "low": 338.15,
     "0.0%": 430.5,
-    "23.6%": 408.7,
+    "23.6%": 408.71,
     "38.2%": 395.22,
     "50.0%": 384.32,
     "61.8%": 373.43,
@@ -63,7 +63,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 13166575459.34,
+    "avg_dollar_volume": 13184190065.81,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -82,8 +82,8 @@
     }
   },
   "vwap": {
-    "intraday": 370.5111,
-    "avwap_60d": 383.3042,
+    "intraday": 370.5208,
+    "avwap_60d": 383.3538,
     "anchor_idx": 100,
     "anchor_date": "2026-11-05"
   }

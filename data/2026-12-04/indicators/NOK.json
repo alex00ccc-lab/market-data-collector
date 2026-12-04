@@ -24,7 +24,7 @@
   "kdj": {
     "k": 63.5,
     "d": 54.5,
-    "j": 81.6,
+    "j": 81.5,
     "signal": "bullish"
   },
   "bollinger": {
@@ -63,7 +63,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 483085065.09,
+    "avg_dollar_volume": 483096561.95,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -83,7 +83,7 @@
   },
   "vwap": {
     "intraday": 10.2285,
-    "avwap_60d": 7.5887,
+    "avwap_60d": 7.5888,
     "anchor_idx": 111,
     "anchor_date": "2026-11-20"
   }

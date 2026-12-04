@@ -63,7 +63,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 458375703.3,
+    "avg_dollar_volume": 458418319.89,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -82,8 +82,8 @@
     }
   },
   "vwap": {
-    "intraday": 58.458,
-    "avwap_60d": 53.2143,
+    "intraday": 58.4579,
+    "avwap_60d": 53.2146,
     "anchor_idx": 111,
     "anchor_date": "2026-11-20"
   }

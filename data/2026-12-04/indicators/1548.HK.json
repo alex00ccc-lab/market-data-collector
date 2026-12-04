@@ -1,42 +1,42 @@
 {
   "symbol": "1548.HK",
-  "date": "2026-12-03",
-  "close": 32.0,
+  "date": "2026-12-04",
+  "close": 30.74,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 31.23,
-    "ma10": 29.92,
-    "ma20": 30.64,
-    "ma60": 35.05,
+    "ma5": 31.43,
+    "ma10": 30.22,
+    "ma20": 30.66,
+    "ma60": 35.0,
     "alignment": "mixed"
   },
   "rsi": {
-    "value": 54.2,
+    "value": 50.6,
     "signal": "bullish"
   },
   "macd": {
-    "diff": -0.8511,
-    "dea": -1.4441,
-    "histogram": 1.186,
+    "diff": -0.7849,
+    "dea": -1.3495,
+    "histogram": 1.1292,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 61.2,
-    "d": 53.7,
-    "j": 76.2,
+    "k": 53.7,
+    "d": 51.2,
+    "j": 58.6,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 34.26,
-    "middle": 30.64,
-    "lower": 27.02,
+    "upper": 34.28,
+    "middle": 30.66,
+    "lower": 27.04,
     "bandwidth": 23.6,
-    "position": 0.69,
+    "position": 0.51,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 0.6,
+    "ratio": 0.9,
     "signal": "normal"
   },
   "fibonacci": {
@@ -50,7 +50,7 @@
     "78.6%": 31.29,
     "100.0%": 26.34
   },
-  "trend_strength": "多头",
+  "trend_strength": "震荡",
   "supports": [
     27.0,
     30.22,
@@ -63,28 +63,28 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 1002299486.23,
+    "avg_dollar_volume": 965944352.7,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
-    "bullish": 3,
-    "neutral": 2,
+    "bullish": 2,
+    "neutral": 3,
     "bearish": 0,
-    "overall": "mildly_bullish",
+    "overall": "neutral",
     "five_q": {
       "trend": "neutral",
       "position": "bullish",
-      "structure": "bullish",
+      "structure": "neutral",
       "volume": "neutral",
       "momentum": "bullish"
     }
   },
   "vwap": {
-    "intraday": 29.1637,
-    "avwap_60d": 29.961,
-    "anchor_idx": 113,
+    "intraday": 29.3335,
+    "avwap_60d": 30.1283,
+    "anchor_idx": 112,
     "anchor_date": "2026-11-25"
   }
 }

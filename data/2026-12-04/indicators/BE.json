@@ -1,7 +1,7 @@
 {
   "symbol": "BE",
   "date": "2026-12-03",
-  "close": 227.18,
+  "close": 227.17999,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -16,9 +16,9 @@
     "signal": "bullish"
   },
   "macd": {
-    "diff": -1.9523,
-    "dea": -13.9528,
-    "histogram": 24.001,
+    "diff": -2.0004,
+    "dea": -14.0194,
+    "histogram": 24.038,
     "signal": "golden_cross"
   },
   "kdj": {
@@ -63,7 +63,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 3574853391.24,
+    "avg_dollar_volume": 3576107650.6,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -82,9 +82,9 @@
     }
   },
   "vwap": {
-    "intraday": 221.4476,
-    "avwap_60d": 185.3925,
-    "anchor_idx": 91,
+    "intraday": 230.7277,
+    "avwap_60d": 185.4173,
+    "anchor_idx": 111,
     "anchor_date": "2026-11-20"
   }
 }

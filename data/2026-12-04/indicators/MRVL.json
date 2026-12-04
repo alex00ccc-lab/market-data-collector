@@ -16,9 +16,9 @@
     "signal": "bearish"
   },
   "macd": {
-    "diff": -13.9586,
-    "dea": -20.8034,
-    "histogram": 13.6896,
+    "diff": -14.013,
+    "dea": -20.879,
+    "histogram": 13.732,
     "signal": "golden_cross"
   },
   "kdj": {
@@ -46,7 +46,7 @@
     "23.6%": 257.97,
     "38.2%": 231.18,
     "50.0%": 209.53,
-    "61.8%": 187.88,
+    "61.8%": 187.89,
     "78.6%": 157.06,
     "100.0%": 117.8
   },
@@ -63,7 +63,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 4851362690.34,
+    "avg_dollar_volume": 4852906532.98,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -82,9 +82,9 @@
     }
   },
   "vwap": {
-    "intraday": 203.3394,
-    "avwap_60d": 143.3751,
-    "anchor_idx": 91,
+    "intraday": 224.9954,
+    "avwap_60d": 143.3856,
+    "anchor_idx": 111,
     "anchor_date": "2026-11-20"
   }
 }
