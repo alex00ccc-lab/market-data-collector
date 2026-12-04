@@ -1,0 +1,92 @@
+{
+  "symbol": "KO",
+  "date": "2026-12-03",
+  "close": 94.8499984741211,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 95.14,
+    "ma10": 95.72,
+    "ma20": 96.34,
+    "ma60": 91.73,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 42.2,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": 0.5572,
+    "dea": 1.1856,
+    "histogram": -1.2568,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 42.3,
+    "d": 47.4,
+    "j": 32.0,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 99.03,
+    "middle": 96.34,
+    "lower": 93.64,
+    "bandwidth": 5.6,
+    "position": 0.22,
+    "signal": "below_middle"
+  },
+  "volume": {
+    "ratio": 0.6,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 100.0,
+    "low": 84.66,
+    "0.0%": 100.0,
+    "23.6%": 96.38,
+    "38.2%": 94.14,
+    "50.0%": 92.33,
+    "61.8%": 90.52,
+    "78.6%": 87.94,
+    "100.0%": 84.66
+  },
+  "trend_strength": "空头",
+  "supports": [
+    85.18,
+    86.64,
+    90.68
+  ],
+  "resistances": [
+    88.33,
+    94.81,
+    98.93
+  ],
+  "risk_flags": [
+    "跌破MA20"
+  ],
+  "frame": {
+    "avg_dollar_volume": 1979460108.67,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 0,
+    "neutral": 1,
+    "bearish": 4,
+    "overall": "bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bearish",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 91.9566,
+    "avwap_60d": 93.6386,
+    "anchor_idx": 19,
+    "anchor_date": "2026-10-02"
+  }
+}
