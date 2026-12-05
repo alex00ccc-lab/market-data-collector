@@ -1,0 +1,17 @@
+{
+  "symbol": "SPCX",
+  "date": "2026-12-05",
+  "underlying_price": 138.74,
+  "max_pain": 140,
+  "call_wall": 200,
+  "call_wall_oi": 51622,
+  "put_wall": 110,
+  "put_wall_oi": 34960,
+  "atm_iv": 0.5623,
+  "hv_20d": 0.7061,
+  "iv_hv_gap": -0.1438,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:20.000728+08:00"
+}

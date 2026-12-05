@@ -1,0 +1,17 @@
+{
+  "symbol": "NFLX",
+  "date": "2026-12-05",
+  "underlying_price": 59.78,
+  "max_pain": 64,
+  "call_wall": 70,
+  "call_wall_oi": 29225,
+  "put_wall": 20,
+  "put_wall_oi": 37448,
+  "atm_iv": 0.3663,
+  "hv_20d": 0.2913,
+  "iv_hv_gap": 0.075,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:15.495332+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "GOOGL",
+  "date": "2026-12-05",
+  "underlying_price": 291.71,
+  "max_pain": 290,
+  "call_wall": 300,
+  "call_wall_oi": 36615,
+  "put_wall": 290,
+  "put_wall_oi": 14566,
+  "atm_iv": 0.3639,
+  "hv_20d": 0.4603,
+  "iv_hv_gap": -0.0964,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:11.630550+08:00"
+}

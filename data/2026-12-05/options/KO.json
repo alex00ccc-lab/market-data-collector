@@ -1,0 +1,17 @@
+{
+  "symbol": "KO",
+  "date": "2026-12-05",
+  "underlying_price": 94.85,
+  "max_pain": 95,
+  "call_wall": 95,
+  "call_wall_oi": 12716,
+  "put_wall": 95,
+  "put_wall_oi": 9587,
+  "atm_iv": 0.2052,
+  "hv_20d": 0.1731,
+  "iv_hv_gap": 0.0321,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:12.096869+08:00"
+}

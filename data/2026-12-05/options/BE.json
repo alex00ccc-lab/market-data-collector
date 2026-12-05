@@ -1,0 +1,17 @@
+{
+  "symbol": "BE",
+  "date": "2026-12-05",
+  "underlying_price": 227.18,
+  "max_pain": 200,
+  "call_wall": 200,
+  "call_wall_oi": 5490,
+  "put_wall": 175,
+  "put_wall_oi": 8628,
+  "atm_iv": 0.9327,
+  "hv_20d": 1.602,
+  "iv_hv_gap": -0.6693,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:19.010102+08:00"
+}

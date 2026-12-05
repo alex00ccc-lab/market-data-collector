@@ -1,0 +1,17 @@
+{
+  "symbol": "META",
+  "date": "2026-12-05",
+  "underlying_price": 627.51,
+  "max_pain": 620,
+  "call_wall": 800,
+  "call_wall_oi": 17665,
+  "put_wall": 600,
+  "put_wall_oi": 11716,
+  "atm_iv": 0.4122,
+  "hv_20d": 0.4989,
+  "iv_hv_gap": -0.0868,
+  "expiration": "2026-12-19",
+  "dte": 15,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-05T14:41:14.764754+08:00"
+}
