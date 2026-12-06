@@ -82,7 +82,7 @@ jobs:
           fi
           # Retry up to 2 times on failure (network blips)
           for attempt in 1 2; do
-            python scripts/fetch.py --lenient --markets US,JP,EU,A,HK $FORCE_FLAG 2>&1 | tee fetch.log
+            python scripts/fetch.py --lenient --markets US,EU,A,HK $FORCE_FLAG 2>&1 | tee fetch.log
             EXIT_CODE=${PIPESTATUS[0]}
             if [ "$EXIT_CODE" -eq 0 ]; then
               echo "exit_code=0" >> $GITHUB_OUTPUT
