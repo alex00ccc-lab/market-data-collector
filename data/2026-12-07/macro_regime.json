@@ -13,9 +13,9 @@
           "watch": "利差健康；若跌破 -0.20 → 🔴"
         },
         "BAMLH0A0HYM2": {
-          "value": 3.48,
+          "value": 3.55,
           "light": "🟢",
-          "trend": "stable",
+          "trend": "widening",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
         }
       },
@@ -30,10 +30,10 @@
           "watch": "缩表是否加速（4 周趋势；连续 0 周下降）"
         },
         "SOFR": {
-          "value": 3.93,
+          "value": 3.91,
           "light": "🟢",
           "trend": "stable",
-          "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 +1bp"
+          "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 -1bp"
         }
       },
       "light": "🟡"
@@ -41,7 +41,7 @@
     "expectations": {
       "metrics": {
         "T10YIE": {
-          "value": 2.11,
+          "value": 2.12,
           "light": "🟢",
           "trend": "falling",
           "watch": "若 <1.8（通缩）或 >2.8（通胀恐慌）→ 预期不稳"
@@ -64,5 +64,5 @@
     "Brent": 92.95
   },
   "source": "fred",
-  "timestamp": "2026-12-07T14:37:16.156749+08:00"
+  "timestamp": "2026-12-08T06:33:28.738950+08:00"
 }
