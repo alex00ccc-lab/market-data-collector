@@ -13,7 +13,7 @@
           "watch": "利差健康；若跌破 -0.20 → 🔴"
         },
         "BAMLH0A0HYM2": {
-          "value": 3.55,
+          "value": 3.63,
           "light": "🟢",
           "trend": "widening",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
@@ -64,5 +64,5 @@
     "Brent": 89.97
   },
   "source": "fred",
-  "timestamp": "2026-12-08T18:02:35.550238+08:00"
+  "timestamp": "2026-12-09T05:12:29.221864+08:00"
 }
