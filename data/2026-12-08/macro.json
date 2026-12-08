@@ -1,9 +1,9 @@
 {
   "^VIX": {
     "name": "VIX 恐慌指数",
-    "price": 23.26,
-    "date": "2026-12-07",
-    "change_pct": 7.34
+    "price": 22.03,
+    "date": "2026-12-08",
+    "change_pct": -5.29
   },
   "^TNX": {
     "name": "10年期美债收益率",
@@ -43,32 +43,38 @@
   },
   "^KS11": {
     "name": "韩国KOSPI指数",
-    "price": 5241.55,
-    "date": "2026-12-04",
-    "change_pct": -5.01
+    "price": 5328.41,
+    "date": "2026-12-08",
+    "change_pct": 2.0
   },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 89.44,
-    "date": "2026-12-07",
-    "change_pct": -2.39
+    "price": 89.97,
+    "date": "2026-12-08",
+    "change_pct": 0.09
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 104.64,
-    "date": "2026-12-07",
-    "change_pct": -0.25
+    "price": 104.85,
+    "date": "2026-12-08",
+    "change_pct": 0.2
+  },
+  "000001.SS": {
+    "name": "上证指数",
+    "price": 3639.59,
+    "date": "2026-12-08",
+    "change_pct": 1.08
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22272.52,
-    "date": "2026-12-04",
-    "change_pct": -1.17
+    "price": 22552.78,
+    "date": "2026-12-08",
+    "change_pct": 0.9
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 59944.73,
-    "date": "2026-12-04",
-    "change_pct": -2.7
+    "price": 60012.33,
+    "date": "2026-12-08",
+    "change_pct": 0.65
   }
 }
