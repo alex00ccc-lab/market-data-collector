@@ -1,0 +1,93 @@
+{
+  "symbol": "JPM",
+  "date": "2026-12-08",
+  "close": 311.53,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 318.03,
+    "ma10": 319.34,
+    "ma20": 325.38,
+    "ma60": 333.79,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 31.4,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": -5.4715,
+    "dea": -5.1561,
+    "histogram": -0.6308,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 41.7,
+    "d": 47.2,
+    "j": 30.6,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 347.25,
+    "middle": 325.38,
+    "lower": 303.51,
+    "bandwidth": 13.4,
+    "position": 0.18,
+    "signal": "below_middle"
+  },
+  "volume": {
+    "ratio": 1.7,
+    "signal": "surge_down"
+  },
+  "fibonacci": {
+    "high": 359.8,
+    "low": 305.38,
+    "0.0%": 359.8,
+    "23.6%": 346.96,
+    "38.2%": 339.01,
+    "50.0%": 332.59,
+    "61.8%": 326.17,
+    "78.6%": 317.03,
+    "100.0%": 305.38
+  },
+  "trend_strength": "空头",
+  "supports": [
+    310.53,
+    331.58,
+    334.49
+  ],
+  "resistances": [
+    339.72,
+    346.19,
+    352.11
+  ],
+  "risk_flags": [
+    "跌破MA20",
+    "放量下跌"
+  ],
+  "frame": {
+    "avg_dollar_volume": 2181891319.14,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 1,
+    "neutral": 0,
+    "bearish": 4,
+    "overall": "bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bullish",
+      "structure": "bearish",
+      "volume": "bearish",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 341.7142,
+    "avwap_60d": 317.9879,
+    "anchor_idx": 88,
+    "anchor_date": "2026-11-20"
+  }
+}
