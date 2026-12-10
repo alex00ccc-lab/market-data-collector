@@ -58,22 +58,6 @@
       "notes": "DSA 自选股"
     },
     {
-      "symbol": "NFLX",
-      "market": "US",
-      "name": "奈飞 Netflix",
-      "sector": "流媒体",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
-      "symbol": "AMD",
-      "market": "US",
-      "name": "超威半导体 AMD",
-      "sector": "半导体",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
       "symbol": "INTC",
       "market": "US",
       "name": "英特尔 Intel",
@@ -144,6 +128,38 @@
       "sector": "商业航天",
       "added": "2026-09-03",
       "notes": "商业航天候选"
+    },
+    {
+      "symbol": "U",
+      "market": "US",
+      "name": "Unity Software",
+      "sector": "游戏引擎/软件",
+      "added": "2026-12-10",
+      "notes": "DSA 自选股新增"
+    },
+    {
+      "symbol": "S",
+      "market": "US",
+      "name": "SentinelOne",
+      "sector": "网络安全",
+      "added": "2026-12-10",
+      "notes": "DSA 自选股新增"
+    },
+    {
+      "symbol": "NTSK",
+      "market": "US",
+      "name": "Netskope",
+      "sector": "网络安全",
+      "added": "2026-12-10",
+      "notes": "DSA 自选股新增"
+    },
+    {
+      "symbol": "GS",
+      "market": "US",
+      "name": "高盛 Goldman Sachs",
+      "sector": "金融",
+      "added": "2026-12-10",
+      "notes": "DSA 自选股新增"
     }
   ]
 }
