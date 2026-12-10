@@ -1,0 +1,90 @@
+{
+  "symbol": "AAPL",
+  "date": "2026-12-09",
+  "close": 352.27,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 349.7,
+    "ma10": 351.88,
+    "ma20": 351.88,
+    "ma60": 344.13,
+    "alignment": "mixed"
+  },
+  "rsi": {
+    "value": 49.8,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": 1.5086,
+    "dea": 2.2174,
+    "histogram": -1.4176,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 51.4,
+    "d": 50.5,
+    "j": 53.3,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 359.44,
+    "middle": 351.88,
+    "lower": 344.32,
+    "bandwidth": 4.3,
+    "position": 0.53,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 1.0,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 360.83,
+    "low": 325.33,
+    "0.0%": 360.83,
+    "23.6%": 352.45,
+    "38.2%": 347.27,
+    "50.0%": 343.08,
+    "61.8%": 338.89,
+    "78.6%": 332.93,
+    "100.0%": 325.33
+  },
+  "trend_strength": "震荡",
+  "supports": [
+    331.9,
+    339.5,
+    342.56
+  ],
+  "resistances": [
+    341.07,
+    356.27,
+    358.54
+  ],
+  "risk_flags": [],
+  "frame": {
+    "avg_dollar_volume": 14506779950.45,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 0,
+    "neutral": 4,
+    "bearish": 1,
+    "overall": "neutral",
+    "five_q": {
+      "trend": "neutral",
+      "position": "neutral",
+      "structure": "neutral",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 332.9855,
+    "avwap_60d": 345.3142,
+    "anchor_idx": 49,
+    "anchor_date": "2026-09-29"
+  }
+}
