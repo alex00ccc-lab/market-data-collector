@@ -1,43 +1,43 @@
 {
   "symbol": "1548.HK",
   "date": "2026-12-11",
-  "close": 27.8,
+  "close": 28.28,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 30.09,
-    "ma10": 30.76,
-    "ma20": 30.08,
-    "ma60": 34.78,
+    "ma5": 30.18,
+    "ma10": 30.81,
+    "ma20": 30.1,
+    "ma60": 34.79,
     "alignment": "bearish"
   },
   "rsi": {
-    "value": 43.1,
+    "value": 44.2,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -0.8253,
-    "dea": -0.797,
-    "histogram": -0.0566,
-    "signal": "death_cross"
+    "diff": -0.787,
+    "dea": -0.7927,
+    "histogram": 0.0114,
+    "signal": "golden_cross"
   },
   "kdj": {
-    "k": 35.7,
-    "d": 45.2,
-    "j": 16.7,
+    "k": 38.3,
+    "d": 46.1,
+    "j": 22.8,
     "signal": "bearish"
   },
   "bollinger": {
-    "upper": 33.02,
-    "middle": 30.08,
-    "lower": 27.14,
-    "bandwidth": 19.5,
-    "position": 0.11,
+    "upper": 32.97,
+    "middle": 30.1,
+    "lower": 27.23,
+    "bandwidth": 19.1,
+    "position": 0.18,
     "signal": "below_middle"
   },
   "volume": {
-    "ratio": 0.4,
-    "signal": "shrink"
+    "ratio": 1.1,
+    "signal": "normal"
   },
   "fibonacci": {
     "high": 49.46,
@@ -50,7 +50,7 @@
     "78.6%": 31.29,
     "100.0%": 26.34
   },
-  "trend_strength": "空头",
+  "trend_strength": "震荡",
   "supports": [
     27.0,
     30.22,
@@ -62,32 +62,31 @@
     37.7
   ],
   "risk_flags": [
-    "跌破MA20",
-    "缩量警示"
+    "跌破MA20"
   ],
   "frame": {
-    "avg_dollar_volume": 782493120.42,
+    "avg_dollar_volume": 800492322.88,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
     "bullish": 1,
-    "neutral": 1,
-    "bearish": 3,
-    "overall": "mildly_bearish",
+    "neutral": 2,
+    "bearish": 2,
+    "overall": "neutral",
     "five_q": {
       "trend": "bearish",
       "position": "bullish",
       "structure": "bearish",
       "volume": "neutral",
-      "momentum": "bearish"
+      "momentum": "neutral"
     }
   },
   "vwap": {
-    "intraday": 29.7672,
-    "avwap_60d": 30.2087,
-    "anchor_idx": 108,
+    "intraday": 29.8502,
+    "avwap_60d": 30.1305,
+    "anchor_idx": 107,
     "anchor_date": "2026-11-25"
   }
 }

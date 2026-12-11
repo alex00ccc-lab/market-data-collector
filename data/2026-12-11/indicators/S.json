@@ -66,7 +66,7 @@
     "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 401424577.65,
+    "avg_dollar_volume": 401591570.32,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -85,8 +85,8 @@
     }
   },
   "vwap": {
-    "intraday": 23.9024,
-    "avwap_60d": 28.0993,
+    "intraday": 23.9032,
+    "avwap_60d": 28.101,
     "anchor_idx": 83,
     "anchor_date": "2026-11-17"
   }

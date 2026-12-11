@@ -1,7 +1,7 @@
 {
   "symbol": "MSFT",
   "date": "2026-12-10",
-  "close": 441.6,
+  "close": 441.60001,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -16,9 +16,9 @@
     "signal": "bearish"
   },
   "macd": {
-    "diff": -17.1587,
-    "dea": -13.7275,
-    "histogram": -6.8624,
+    "diff": -17.1642,
+    "dea": -13.7352,
+    "histogram": -6.858,
     "signal": "death_cross"
   },
   "kdj": {
@@ -66,7 +66,7 @@
     "触及布林下轨"
   ],
   "frame": {
-    "avg_dollar_volume": 13142078345.12,
+    "avg_dollar_volume": 13180679532.83,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -85,9 +85,9 @@
     }
   },
   "vwap": {
-    "intraday": 493.9095,
+    "intraday": 465.3706,
     "avwap_60d": 448.5367,
-    "anchor_idx": 99,
+    "anchor_idx": 119,
     "anchor_date": "2026-12-10"
   }
 }

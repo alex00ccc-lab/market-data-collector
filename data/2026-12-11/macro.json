@@ -1,33 +1,33 @@
 {
   "^VIX": {
     "name": "VIX 恐慌指数",
-    "price": 26.23,
-    "date": "2026-12-10",
-    "change_pct": 26.53
+    "price": 25.98,
+    "date": "2026-12-11",
+    "change_pct": -0.95
   },
   "^TNX": {
     "name": "10年期美债收益率",
-    "price": 4.93,
-    "date": "2026-12-10",
-    "change_pct": -0.16
+    "price": 4.89,
+    "date": "2026-12-11",
+    "change_pct": -0.69
   },
   "^TYX": {
     "name": "30年期美债收益率",
-    "price": 5.3,
-    "date": "2026-12-10",
-    "change_pct": -0.17
+    "price": 5.29,
+    "date": "2026-12-11",
+    "change_pct": -0.23
   },
   "^IRX": {
     "name": "13周国库券收益率",
-    "price": 4.24,
-    "date": "2026-12-10",
-    "change_pct": -0.07
+    "price": 4.23,
+    "date": "2026-12-11",
+    "change_pct": -0.24
   },
   "^FVX": {
     "name": "5年期美债收益率",
-    "price": 4.78,
-    "date": "2026-12-10",
-    "change_pct": -0.06
+    "price": 4.73,
+    "date": "2026-12-11",
+    "change_pct": -0.94
   },
   "^SOX": {
     "name": "费城半导体指数SOX",
@@ -43,38 +43,38 @@
   },
   "^KS11": {
     "name": "韩国KOSPI指数",
-    "price": 5119.28,
+    "price": 5064.32,
     "date": "2026-12-11",
-    "change_pct": -2.69
+    "change_pct": -5.36
   },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 88.77,
-    "date": "2026-12-10",
-    "change_pct": -1.04
+    "price": 83.58,
+    "date": "2026-12-11",
+    "change_pct": -7.32
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 105.6,
-    "date": "2026-12-10",
-    "change_pct": 0.91
+    "price": 105.26,
+    "date": "2026-12-11",
+    "change_pct": -0.39
   },
   "000001.SS": {
     "name": "上证指数",
-    "price": 3606.36,
+    "price": 3629.1,
     "date": "2026-12-11",
-    "change_pct": -0.79
+    "change_pct": -0.65
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22015.64,
+    "price": 22227.41,
     "date": "2026-12-11",
-    "change_pct": -1.91
+    "change_pct": -0.88
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 57794.3,
+    "price": 57564.61,
     "date": "2026-12-11",
-    "change_pct": -2.63
+    "change_pct": -3.76
   }
 }
