@@ -1,0 +1,90 @@
+{
+  "symbol": "RKLB",
+  "date": "2026-12-10",
+  "close": 56.67,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 56.46,
+    "ma10": 56.43,
+    "ma20": 54.72,
+    "ma60": 59.74,
+    "alignment": "bullish"
+  },
+  "rsi": {
+    "value": 57.4,
+    "signal": "bullish"
+  },
+  "macd": {
+    "diff": 0.0218,
+    "dea": -0.8469,
+    "histogram": 1.7374,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 51.4,
+    "d": 50.5,
+    "j": 53.4,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 64.71,
+    "middle": 54.72,
+    "lower": 44.73,
+    "bandwidth": 36.5,
+    "position": 0.6,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 1.0,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 78.28,
+    "low": 42.12,
+    "0.0%": 78.28,
+    "23.6%": 69.75,
+    "38.2%": 64.47,
+    "50.0%": 60.2,
+    "61.8%": 55.93,
+    "78.6%": 49.86,
+    "100.0%": 42.12
+  },
+  "trend_strength": "多头",
+  "supports": [
+    45.42,
+    45.99,
+    50.84
+  ],
+  "resistances": [
+    59.1,
+    60.13,
+    66.15
+  ],
+  "risk_flags": [],
+  "frame": {
+    "avg_dollar_volume": 769762199.17,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 3,
+    "neutral": 2,
+    "bearish": 0,
+    "overall": "mildly_bullish",
+    "five_q": {
+      "trend": "bullish",
+      "position": "neutral",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 64.0306,
+    "avwap_60d": 52.8455,
+    "anchor_idx": 86,
+    "anchor_date": "2026-11-20"
+  }
+}

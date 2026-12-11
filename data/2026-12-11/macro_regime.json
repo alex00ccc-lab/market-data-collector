@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "regime": "EVENT_NEAR",
+  "regime_label": "事件临近",
+  "regime_light": "🟠",
+  "forces": {
+    "leverage": {
+      "metrics": {
+        "T10Y2Y": {
+          "value": 0.15,
+          "light": "🟡",
+          "trend": "flattening",
+          "watch": "利差平坦；若跌破 -0.20 → 🔴"
+        },
+        "BAMLH0A0HYM2": {
+          "value": 3.65,
+          "light": "🟢",
+          "trend": "widening",
+          "watch": "若升破 5.50 → 🔴，停新增 CSP"
+        }
+      },
+      "light": "🟡"
+    },
+    "liquidity": {
+      "metrics": {
+        "WALCL": {
+          "value": 6743107.0,
+          "light": "🟡",
+          "trend": "contracting",
+          "watch": "缩表是否加速（4 周趋势；连续 0 周下降）"
+        },
+        "SOFR": {
+          "value": 3.91,
+          "light": "🟢",
+          "trend": "stable",
+          "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 -1bp"
+        }
+      },
+      "light": "🟡"
+    },
+    "expectations": {
+      "metrics": {
+        "T10YIE": {
+          "value": 2.13,
+          "light": "🟢",
+          "trend": "falling",
+          "watch": "若 <1.8（通缩）或 >2.8（通胀恐慌）→ 预期不稳"
+        }
+      },
+      "light": "🟢"
+    }
+  },
+  "events": {
+    "next": {
+      "type": "PPI",
+      "date": "2026-12-11",
+      "days": 0,
+      "light": "🟠"
+    }
+  },
+  "context": {
+    "VIX": 26.23,
+    "TNX_10y": 4.93,
+    "Brent": 88.77
+  },
+  "source": "fred",
+  "timestamp": "2026-12-11T10:23:26.899431+08:00"
+}

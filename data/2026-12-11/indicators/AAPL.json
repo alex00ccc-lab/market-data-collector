@@ -1,0 +1,93 @@
+{
+  "symbol": "AAPL",
+  "date": "2026-12-10",
+  "close": 341.43,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 348.62,
+    "ma10": 350.46,
+    "ma20": 351.17,
+    "ma60": 344.28,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 43.1,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": 0.6342,
+    "dea": 1.9183,
+    "histogram": -2.5682,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 34.3,
+    "d": 44.8,
+    "j": 13.5,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 359.79,
+    "middle": 351.17,
+    "lower": 342.55,
+    "bandwidth": 4.9,
+    "position": -0.07,
+    "signal": "lower_band"
+  },
+  "volume": {
+    "ratio": 1.1,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 360.83,
+    "low": 325.33,
+    "0.0%": 360.83,
+    "23.6%": 352.45,
+    "38.2%": 347.27,
+    "50.0%": 343.08,
+    "61.8%": 338.89,
+    "78.6%": 332.93,
+    "100.0%": 325.33
+  },
+  "trend_strength": "空头",
+  "supports": [
+    331.9,
+    339.5,
+    342.56
+  ],
+  "resistances": [
+    341.07,
+    356.27,
+    358.54
+  ],
+  "risk_flags": [
+    "跌破MA20",
+    "触及布林下轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 14548252928.95,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 0,
+    "neutral": 2,
+    "bearish": 3,
+    "overall": "mildly_bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "neutral",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 333.1463,
+    "avwap_60d": 345.3036,
+    "anchor_idx": 48,
+    "anchor_date": "2026-09-29"
+  }
+}

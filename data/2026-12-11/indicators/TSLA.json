@@ -1,0 +1,92 @@
+{
+  "symbol": "TSLA",
+  "date": "2026-12-10",
+  "close": 347.87,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 368.07,
+    "ma10": 392.79,
+    "ma20": 386.48,
+    "ma60": 379.77,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 43.2,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": -3.392,
+    "dea": 5.0151,
+    "histogram": -16.8142,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 34.2,
+    "d": 44.7,
+    "j": 13.1,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 434.75,
+    "middle": 386.48,
+    "lower": 338.22,
+    "bandwidth": 25.0,
+    "position": 0.1,
+    "signal": "below_middle"
+  },
+  "volume": {
+    "ratio": 0.8,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 430.5,
+    "low": 338.15,
+    "0.0%": 430.5,
+    "23.6%": 408.71,
+    "38.2%": 395.22,
+    "50.0%": 384.32,
+    "61.8%": 373.43,
+    "78.6%": 357.91,
+    "100.0%": 338.15
+  },
+  "trend_strength": "空头",
+  "supports": [
+    343.69,
+    345.82,
+    354.72
+  ],
+  "resistances": [
+    397.45,
+    407.46,
+    424.76
+  ],
+  "risk_flags": [
+    "跌破MA20"
+  ],
+  "frame": {
+    "avg_dollar_volume": 13456998622.68,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 1,
+    "neutral": 1,
+    "bearish": 3,
+    "overall": "mildly_bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bullish",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 368.7158,
+    "avwap_60d": 379.5821,
+    "anchor_idx": 95,
+    "anchor_date": "2026-11-05"
+  }
+}
