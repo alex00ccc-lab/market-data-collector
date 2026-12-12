@@ -1,0 +1,94 @@
+{
+  "symbol": "COST",
+  "date": "2026-12-11",
+  "close": 1048.88,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 1075.81,
+    "ma10": 1082.64,
+    "ma20": 1091.16,
+    "ma60": 1015.49,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 29.7,
+    "signal": "oversold"
+  },
+  "macd": {
+    "diff": 8.2658,
+    "dea": 17.0595,
+    "histogram": -17.5874,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 33.7,
+    "d": 44.6,
+    "j": 12.1,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 1121.04,
+    "middle": 1091.16,
+    "lower": 1061.29,
+    "bandwidth": 5.5,
+    "position": -0.21,
+    "signal": "lower_band"
+  },
+  "volume": {
+    "ratio": 1.2,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 1123.67,
+    "low": 883.1,
+    "0.0%": 1123.67,
+    "23.6%": 1066.9,
+    "38.2%": 1031.77,
+    "50.0%": 1003.38,
+    "61.8%": 975.0,
+    "78.6%": 934.58,
+    "100.0%": 883.1
+  },
+  "trend_strength": "空头",
+  "supports": [
+    893.74,
+    982.73,
+    1077.06
+  ],
+  "resistances": [
+    1018.21,
+    1105.04,
+    1113.74
+  ],
+  "risk_flags": [
+    "RSI超卖",
+    "跌破MA20",
+    "触及布林下轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 2774634705.11,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 0,
+    "neutral": 2,
+    "bearish": 3,
+    "overall": "mildly_bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "neutral",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 990.2747,
+    "avwap_60d": 1017.32,
+    "anchor_idx": 40,
+    "anchor_date": "2026-09-18"
+  }
+}

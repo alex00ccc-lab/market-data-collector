@@ -1,0 +1,92 @@
+{
+  "symbol": "JEPQ",
+  "date": "2026-12-11",
+  "close": 52.86,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 53.04,
+    "ma10": 53.76,
+    "ma20": 53.8,
+    "ma60": 57.48,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 58.6,
+    "signal": "bullish"
+  },
+  "macd": {
+    "diff": -0.9766,
+    "dea": -0.9984,
+    "histogram": 0.0436,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 41.4,
+    "d": 47.1,
+    "j": 30.0,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 56.08,
+    "middle": 53.8,
+    "lower": 51.52,
+    "bandwidth": 8.5,
+    "position": 0.29,
+    "signal": "below_middle"
+  },
+  "volume": {
+    "ratio": 0.9,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 61.44,
+    "low": 50.52,
+    "0.0%": 61.44,
+    "23.6%": 58.86,
+    "38.2%": 57.27,
+    "50.0%": 55.98,
+    "61.8%": 54.69,
+    "78.6%": 52.86,
+    "100.0%": 50.52
+  },
+  "trend_strength": "震荡",
+  "supports": [
+    50.84,
+    53.71,
+    58.42
+  ],
+  "resistances": [
+    54.89,
+    60.06,
+    61.27
+  ],
+  "risk_flags": [
+    "跌破MA20"
+  ],
+  "frame": {
+    "avg_dollar_volume": 398871116.44,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 2,
+    "neutral": 1,
+    "bearish": 2,
+    "overall": "neutral",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bullish",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 58.1052,
+    "avwap_60d": 53.198,
+    "anchor_idx": 105,
+    "anchor_date": "2026-11-20"
+  }
+}
