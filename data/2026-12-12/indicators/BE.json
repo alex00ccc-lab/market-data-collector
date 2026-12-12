@@ -65,7 +65,7 @@
     "跌破MA20"
   ],
   "frame": {
-    "avg_dollar_volume": 3156364315.59,
+    "avg_dollar_volume": 3157267028.54,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,8 +84,8 @@
     }
   },
   "vwap": {
-    "intraday": 220.4847,
-    "avwap_60d": 187.8521,
+    "intraday": 220.482,
+    "avwap_60d": 187.8476,
     "anchor_idx": 85,
     "anchor_date": "2026-11-20"
   }

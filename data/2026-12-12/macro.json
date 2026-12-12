@@ -41,28 +41,40 @@
     "date": "2026-12-11",
     "change_pct": 1.09
   },
+  "^KS11": {
+    "name": "韩国KOSPI指数",
+    "price": 5064.32,
+    "date": "2026-12-11",
+    "change_pct": -5.36
+  },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 82.74,
+    "price": 84.77,
     "date": "2026-12-11",
-    "change_pct": -8.25
+    "change_pct": -6.0
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 105.49,
+    "price": 105.51,
     "date": "2026-12-11",
-    "change_pct": -0.17
+    "change_pct": -0.15
+  },
+  "000001.SS": {
+    "name": "上证指数",
+    "price": 3629.1,
+    "date": "2026-12-11",
+    "change_pct": -0.65
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22424.43,
-    "date": "2026-12-10",
-    "change_pct": -0.08
+    "price": 22227.41,
+    "date": "2026-12-11",
+    "change_pct": -0.88
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 59814.04,
-    "date": "2026-12-10",
-    "change_pct": 0.77
+    "price": 57564.61,
+    "date": "2026-12-11",
+    "change_pct": -3.76
   }
 }

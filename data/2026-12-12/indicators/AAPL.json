@@ -66,7 +66,7 @@
     "触及布林下轨"
   ],
   "frame": {
-    "avg_dollar_volume": 14697904742.78,
+    "avg_dollar_volume": 14716153913.98,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -85,8 +85,8 @@
     }
   },
   "vwap": {
-    "intraday": 333.2723,
-    "avwap_60d": 345.2049,
+    "intraday": 333.2738,
+    "avwap_60d": 345.2023,
     "anchor_idx": 47,
     "anchor_date": "2026-09-29"
   }
