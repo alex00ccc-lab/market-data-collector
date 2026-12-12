@@ -1,0 +1,17 @@
+{
+  "symbol": "JPM",
+  "date": "2026-12-12",
+  "underlying_price": 302.9,
+  "max_pain": 322.5,
+  "call_wall": 340,
+  "call_wall_oi": 5685,
+  "put_wall": 300,
+  "put_wall_oi": 5180,
+  "atm_iv": 0.3197,
+  "hv_20d": 0.2341,
+  "iv_hv_gap": 0.0856,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:04.896993+08:00"
+}

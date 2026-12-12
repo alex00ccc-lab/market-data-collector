@@ -1,0 +1,17 @@
+{
+  "symbol": "LITE",
+  "date": "2026-12-12",
+  "underlying_price": 574.78,
+  "max_pain": 640,
+  "call_wall": 600,
+  "call_wall_oi": 1219,
+  "put_wall": 600,
+  "put_wall_oi": 5023,
+  "atm_iv": 0.9588,
+  "hv_20d": 1.1618,
+  "iv_hv_gap": -0.203,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:05.513474+08:00"
+}

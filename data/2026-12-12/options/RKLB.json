@@ -1,0 +1,17 @@
+{
+  "symbol": "RKLB",
+  "date": "2026-12-12",
+  "underlying_price": 55.84,
+  "max_pain": 51,
+  "call_wall": 70,
+  "call_wall_oi": 9231,
+  "put_wall": 20,
+  "put_wall_oi": 16212,
+  "atm_iv": 1.0191,
+  "hv_20d": 0.9144,
+  "iv_hv_gap": 0.1047,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:07.932864+08:00"
+}

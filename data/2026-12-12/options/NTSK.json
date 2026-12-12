@@ -1,0 +1,17 @@
+{
+  "symbol": "NTSK",
+  "date": "2026-12-12",
+  "underlying_price": 33.51,
+  "max_pain": 22.5,
+  "call_wall": 22.5,
+  "call_wall_oi": 12119,
+  "put_wall": 30,
+  "put_wall_oi": 6087,
+  "atm_iv": 0.9363,
+  "hv_20d": 1.2272,
+  "iv_hv_gap": -0.2909,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:09.843095+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "GS",
+  "date": "2026-12-12",
+  "underlying_price": 792.53,
+  "max_pain": 850,
+  "call_wall": 1000,
+  "call_wall_oi": 1953,
+  "put_wall": 195,
+  "put_wall_oi": 2274,
+  "atm_iv": 0.4392,
+  "hv_20d": 0.392,
+  "iv_hv_gap": 0.0472,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:10.568574+08:00"
+}

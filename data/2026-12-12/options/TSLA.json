@@ -1,0 +1,17 @@
+{
+  "symbol": "TSLA",
+  "date": "2026-12-12",
+  "underlying_price": 349.17,
+  "max_pain": 355,
+  "call_wall": 500,
+  "call_wall_oi": 25086,
+  "put_wall": 300,
+  "put_wall_oi": 22368,
+  "atm_iv": 0.5569,
+  "hv_20d": 0.7163,
+  "iv_hv_gap": -0.1595,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:02:55.732799+08:00"
+}

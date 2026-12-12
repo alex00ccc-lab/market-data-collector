@@ -1,0 +1,17 @@
+{
+  "symbol": "LRCX",
+  "date": "2026-12-12",
+  "underlying_price": 182.15,
+  "max_pain": 205,
+  "call_wall": 300,
+  "call_wall_oi": 4672,
+  "put_wall": 180,
+  "put_wall_oi": 15088,
+  "atm_iv": 0.8998,
+  "hv_20d": 0.9171,
+  "iv_hv_gap": -0.0173,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:02:56.093010+08:00"
+}

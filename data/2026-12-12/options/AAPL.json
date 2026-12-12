@@ -1,0 +1,17 @@
+{
+  "symbol": "AAPL",
+  "date": "2026-12-12",
+  "underlying_price": 338.65,
+  "max_pain": 320,
+  "call_wall": 360,
+  "call_wall_oi": 44751,
+  "put_wall": 300,
+  "put_wall_oi": 50607,
+  "atm_iv": 0.3088,
+  "hv_20d": 0.1937,
+  "iv_hv_gap": 0.1151,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:00.950229+08:00"
+}

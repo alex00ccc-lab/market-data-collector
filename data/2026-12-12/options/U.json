@@ -1,0 +1,17 @@
+{
+  "symbol": "U",
+  "date": "2026-12-12",
+  "underlying_price": 52.69,
+  "max_pain": 48,
+  "call_wall": 55,
+  "call_wall_oi": 15430,
+  "put_wall": 35,
+  "put_wall_oi": 3241,
+  "atm_iv": 0.6826,
+  "hv_20d": 0.5478,
+  "iv_hv_gap": 0.1348,
+  "expiration": "2026-12-19",
+  "dte": 8,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-12T22:03:08.666305+08:00"
+}
