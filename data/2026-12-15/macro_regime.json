@@ -13,7 +13,7 @@
           "watch": "利差平坦；若跌破 -0.20 → 🔴"
         },
         "BAMLH0A0HYM2": {
-          "value": 3.8,
+          "value": 3.85,
           "light": "🟢",
           "trend": "widening",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
@@ -30,7 +30,7 @@
           "watch": "缩表是否加速（4 周趋势；连续 0 周下降）"
         },
         "SOFR": {
-          "value": 4.13,
+          "value": 4.14,
           "light": "🔴",
           "trend": "spiking",
           "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 +21bp"
@@ -51,7 +51,12 @@
     }
   },
   "events": {
-    "next": null
+    "next": {
+      "type": "CPI",
+      "date": "2027-01-13",
+      "days": 29,
+      "light": "🟢"
+    }
   },
   "context": {
     "VIX": 24.61,
@@ -59,5 +64,5 @@
     "Brent": 85.09
   },
   "source": "fred",
-  "timestamp": "2026-12-15T14:13:48.467831+08:00"
+  "timestamp": "2026-12-16T02:38:28.762917+08:00"
 }
