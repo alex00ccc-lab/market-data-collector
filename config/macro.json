@@ -1,18 +1,107 @@
 {
   "_description": "宏观市场指标清单。所有数据来自公开API，每日自动抓取。",
   "indicators": [
-    {"symbol": "^VIX",    "market": "US", "name": "VIX 恐慌指数",      "source": "yfinance"},
-    {"symbol": "^TNX",    "market": "US", "name": "10年期美债收益率",    "source": "yfinance"},
-    {"symbol": "^TYX",    "market": "US", "name": "30年期美债收益率",    "source": "yfinance"},
-    {"symbol": "^IRX",    "market": "US", "name": "13周国库券收益率",    "source": "yfinance"},
-    {"symbol": "^FVX",    "market": "US", "name": "5年期美债收益率",     "source": "yfinance"},
-    {"symbol": "^SOX",    "market": "US", "name": "费城半导体指数SOX",    "source": "yfinance"},
-    {"symbol": "^IXIC",   "market": "US", "name": "纳斯达克综合指数",      "source": "yfinance"},
-    {"symbol": "^KS11",   "market": "KR", "name": "韩国KOSPI指数",      "source": "yfinance"},
-    {"symbol": "BZ=F",    "market": "US", "name": "布伦特原油期货",      "source": "yfinance"},
-    {"symbol": "DX-Y.NYB","market": "US", "name": "美元指数DXY",         "source": "yfinance"},
-    {"symbol": "000001.SS","market": "A", "name": "上证指数",            "source": "yfinance"},
-    {"symbol": "^HSI",     "market": "HK", "name": "恒生指数",            "source": "yfinance"},
-    {"symbol": "^N225",    "market": "JP", "name": "日经225指数",         "source": "yfinance"}
+    {
+      "symbol": "^VIX",
+      "market": "US",
+      "name": "VIX 恐慌指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^TNX",
+      "market": "US",
+      "name": "10年期美债收益率",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^TYX",
+      "market": "US",
+      "name": "30年期美债收益率",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^IRX",
+      "market": "US",
+      "name": "13周国库券收益率",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^FVX",
+      "market": "US",
+      "name": "5年期美债收益率",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^SOX",
+      "market": "US",
+      "name": "费城半导体指数SOX",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^IXIC",
+      "market": "US",
+      "name": "纳斯达克综合指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^KS11",
+      "market": "KR",
+      "name": "韩国KOSPI指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "BZ=F",
+      "market": "US",
+      "name": "布伦特原油期货",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "market": "US",
+      "name": "美元指数DXY",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "000001.SS",
+      "market": "A",
+      "name": "上证指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^HSI",
+      "market": "HK",
+      "name": "恒生指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^N225",
+      "market": "JP",
+      "name": "日经225指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "^NDX",
+      "market": "US",
+      "name": "纳斯达克100指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "GC=F",
+      "market": "US",
+      "name": "COMEX黄金期货",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "000688.SS",
+      "market": "A",
+      "name": "科创50指数",
+      "source": "yfinance"
+    },
+    {
+      "symbol": "399006.SZ",
+      "market": "A",
+      "name": "创业板指",
+      "source": "yfinance"
+    }
   ]
 }

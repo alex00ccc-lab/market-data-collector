@@ -18,34 +18,10 @@
       "notes": "成长仓候选，待今晚美股抓取回填基本面"
     },
     {
-      "symbol": "KO",
-      "market": "US",
-      "name": "可口可乐",
-      "sector": "必选消费",
-      "added": "2026-08-19",
-      "notes": "防御分红仓候选，待今晚美股抓取回填基本面"
-    },
-    {
-      "symbol": "AAPL",
-      "market": "US",
-      "name": "苹果 Apple",
-      "sector": "科技硬件",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股对齐持仓系统指标体系"
-    },
-    {
       "symbol": "MSFT",
       "market": "US",
       "name": "微软 Microsoft",
       "sector": "软件",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
-      "symbol": "AMZN",
-      "market": "US",
-      "name": "亚马逊 Amazon",
-      "sector": "消费互联网",
       "added": "2026-08-21",
       "notes": "DSA 自选股"
     },
@@ -58,34 +34,10 @@
       "notes": "DSA 自选股"
     },
     {
-      "symbol": "INTC",
+      "symbol": "AMZN",
       "market": "US",
-      "name": "英特尔 Intel",
-      "sector": "半导体",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
-      "symbol": "AVGO",
-      "market": "US",
-      "name": "博通 Broadcom",
-      "sector": "半导体",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
-      "symbol": "COST",
-      "market": "US",
-      "name": "好市多 Costco",
-      "sector": "必需消费",
-      "added": "2026-08-21",
-      "notes": "DSA 自选股"
-    },
-    {
-      "symbol": "JPM",
-      "market": "US",
-      "name": "摩根大通 JPMorgan",
-      "sector": "金融",
+      "name": "亚马逊 Amazon",
+      "sector": "消费互联网",
       "added": "2026-08-21",
       "notes": "DSA 自选股"
     },
@@ -98,44 +50,12 @@
       "notes": "光通信/CPO 候选"
     },
     {
-      "symbol": "BE",
-      "market": "US",
-      "name": "Bloom Energy",
-      "sector": "工业",
-      "added": "2026-09-03",
-      "notes": "燃料电池/数据中心供电候选"
-    },
-    {
       "symbol": "MRVL",
       "market": "US",
       "name": "Marvell 迈威尔",
       "sector": "半导体",
       "added": "2026-09-03",
       "notes": "AI 定制芯片候选"
-    },
-    {
-      "symbol": "SPCX",
-      "market": "US",
-      "name": "SpaceX",
-      "sector": "商业航天",
-      "added": "2026-09-03",
-      "notes": "2026-06 IPO，高波动候选"
-    },
-    {
-      "symbol": "RKLB",
-      "market": "US",
-      "name": "Rocket Lab",
-      "sector": "商业航天",
-      "added": "2026-09-03",
-      "notes": "商业航天候选"
-    },
-    {
-      "symbol": "U",
-      "market": "US",
-      "name": "Unity Software",
-      "sector": "游戏引擎/软件",
-      "added": "2026-12-10",
-      "notes": "DSA 自选股新增"
     },
     {
       "symbol": "S",
@@ -154,12 +74,60 @@
       "notes": "DSA 自选股新增"
     },
     {
-      "symbol": "GS",
+      "symbol": "SPCX",
       "market": "US",
-      "name": "高盛 Goldman Sachs",
-      "sector": "金融",
-      "added": "2026-12-10",
-      "notes": "DSA 自选股新增"
+      "name": "SpaceX",
+      "sector": "商业航天",
+      "added": "2026-09-03",
+      "notes": "2026-06 IPO，高波动候选"
+    },
+    {
+      "symbol": "SMH",
+      "market": "US",
+      "name": "半导体ETF",
+      "sector": "半导体",
+      "added": "2026-12-15",
+      "notes": "板块型观察"
+    },
+    {
+      "symbol": "XLP",
+      "market": "US",
+      "name": "必需消费ETF",
+      "sector": "必选消费",
+      "added": "2026-12-15",
+      "notes": "防御观察"
+    },
+    {
+      "symbol": "PANW",
+      "market": "US",
+      "name": "Palo Alto Networks",
+      "sector": "网络安全",
+      "added": "2026-12-15",
+      "notes": "网络安全候选"
+    },
+    {
+      "symbol": "VRT",
+      "market": "US",
+      "name": "Vertiv",
+      "sector": "数据中心基础设施",
+      "added": "2026-12-15",
+      "notes": "数据中心电力/散热候选"
+    },
+    {
+      "symbol": "515650",
+      "market": "A",
+      "name": "消费50ETF富国",
+      "sector": "必选消费",
+      "added": "2026-12-15",
+      "notes": "中证消费50，A股消费观察"
+    },
+    {
+      "symbol": "0700.HK",
+      "market": "HK",
+      "name": "腾讯控股",
+      "sector": "互联网",
+      "added": "2026-12-15",
+      "notes": "港股核心观察"
     }
   ]
 }
