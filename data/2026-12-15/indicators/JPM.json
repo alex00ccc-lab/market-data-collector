@@ -1,0 +1,95 @@
+{
+  "symbol": "JPM",
+  "date": "2026-12-14",
+  "close": 294.089996,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 304.88,
+    "ma10": 312.71,
+    "ma20": 317.3,
+    "ma60": 330.66,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 24.2,
+    "signal": "oversold"
+  },
+  "macd": {
+    "diff": -8.2152,
+    "dea": -5.763,
+    "histogram": -4.9044,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 34.4,
+    "d": 44.8,
+    "j": 13.7,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 336.7,
+    "middle": 317.3,
+    "lower": 297.89,
+    "bandwidth": 12.2,
+    "position": -0.1,
+    "signal": "lower_band"
+  },
+  "volume": {
+    "ratio": 1.7,
+    "signal": "surge_down"
+  },
+  "fibonacci": {
+    "high": 359.8,
+    "low": 292.86,
+    "0.0%": 359.8,
+    "23.6%": 344.0,
+    "38.2%": 334.23,
+    "50.0%": 326.33,
+    "61.8%": 318.43,
+    "78.6%": 307.19,
+    "100.0%": 292.86
+  },
+  "trend_strength": "空头",
+  "supports": [
+    310.53,
+    331.58,
+    334.49
+  ],
+  "resistances": [
+    325.1,
+    346.19,
+    352.11
+  ],
+  "risk_flags": [
+    "RSI超卖",
+    "跌破MA20",
+    "放量下跌",
+    "触及布林下轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 2466554669.01,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 1,
+    "neutral": 0,
+    "bearish": 4,
+    "overall": "bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "bullish",
+      "structure": "bearish",
+      "volume": "bearish",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 338.9889,
+    "avwap_60d": 297.2333,
+    "anchor_idx": 119,
+    "anchor_date": "2026-12-14"
+  }
+}
