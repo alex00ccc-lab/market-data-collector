@@ -85,6 +85,9 @@ class IndicatorResult:
     # Volume
     vol_ratio: float = 1.0             # latest / 5-day avg
     vol_signal: str = "normal"         # surge / shrink / normal
+    # ATR / HV（P0 补算，0 API，全市场通用；bar 不足 None）
+    atr_14: Optional[float] = None     # 14-day Average True Range (daily dollar range)
+    hv_20d: Optional[float] = None     # 20-day annualized historical volatility (decimal)
     # Fibonacci
     fib_levels: dict[str, float] = field(default_factory=dict)
     # Trend
@@ -110,6 +113,8 @@ class IndicatorResult:
             "symbol": self.symbol,
             "date": self.date,
             "close": self.close,
+            "atr_14": self.atr_14,
+            "hv_20d": self.hv_20d,
             "currency": getattr(self, "currency", ""),
             "skeleton": self.skeleton,
             "ma": {"ma5": self.ma5, "ma10": self.ma10, "ma20": self.ma20, "ma60": self.ma60,
@@ -346,6 +351,48 @@ def calc_volume(volumes: list[float], closes: list[float]) -> dict:
         signal = "normal"
 
     return {"ratio": ratio, "signal": signal}
+
+
+def calc_atr(highs: list[float], lows: list[float], closes: list[float], period: int = 14) -> Optional[float]:
+    """14 日平均真实波幅（Wilder 平滑）。bar 不足返回 None。
+
+    TR = max(high-low, |high-prev_close|, |low-prev_close|)；
+    首个 ATR = 前 ``period`` 个 TR 的均值，此后 Wilder 平滑 ``(ATR*(period-1)+TR)/period``。
+    """
+    if len(closes) < period + 1:
+        return None
+    trs: list[float] = []
+    for i in range(1, len(closes)):
+        h = highs[i]
+        l = lows[i]
+        pc = closes[i - 1]
+        trs.append(max(h - l, abs(h - pc), abs(l - pc)))
+    if len(trs) < period:
+        return None
+    atr = sum(trs[:period]) / period
+    for tr in trs[period:]:
+        atr = (atr * (period - 1) + tr) / period
+    return round(atr, 4)
+
+
+def calc_hv(closes: list[float], period: int = 20) -> Optional[float]:
+    """20 日年化历史波动率（小数，如 0.285 = 28.5%）。bar 不足返回 None。
+
+    简单收益率标准差 × √252，与 options_wall.py 的 ``hv_20d`` 语义一致（年化小数）。
+    """
+    if len(closes) < period + 1:
+        return None
+    returns: list[float] = []
+    for i in range(1, len(closes)):
+        prev = closes[i - 1]
+        if prev > 0:
+            returns.append(closes[i] / prev - 1.0)
+    if len(returns) < period:
+        return None
+    r = returns[-period:]
+    mean = sum(r) / len(r)
+    variance = sum((x - mean) ** 2 for x in r) / len(r)
+    return round((variance ** 0.5) * (252 ** 0.5), 4)
 
 
 def calc_vwap(
@@ -695,6 +742,10 @@ def compute_all(
     vol = calc_volume(volumes, closes)
     result.vol_ratio = vol["ratio"]
     result.vol_signal = vol["signal"]
+
+    # ATR / HV（P0 补算，0 API，全市场通用；bar 不足 None）
+    result.atr_14 = calc_atr(highs, lows, closes)
+    result.hv_20d = calc_hv(closes)
 
     # Fibonacci
     result.fib_levels = calc_fibonacci(highs, lows)
