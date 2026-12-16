@@ -5,6 +5,29 @@
 
 ---
 
+## v15.13 — 2026-12-16 — indicators 补算 atr_14 / hv_20d
+
+| 属性 | 值 |
+|------|-----|
+| **父项目** | holdings-briefing（A/港策略与监控优化 brief P0-2） |
+| **Plan** | Antigravity P0-2 brief |
+
+### 背景
+
+A/港标的无美股期权快照（hv20）且指标 JSON 无 ATR 字段 → 自选股周报止损位永久 UNKNOWN 死锁。
+
+### 改动文件
+
+| 文件 | 改动 |
+|------|------|
+| `scripts/indicators.py` | 新增 `calc_atr`（14 日 Wilder 平滑）+ `calc_hv`（20 日年化波动率，小数），`IndicatorResult`/`to_dict` 增加 `atr_14`/`hv_20d` 顶层字段（0 API 全市场通用） |
+
+### 回滚
+
+`git revert 8eb1c16`。
+
+---
+
 ## v15.12 — 2026-09-27 — 期权墙过期日过滤（dte < 0 排除）
 
 | 属性 | 值 |
