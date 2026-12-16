@@ -2,6 +2,8 @@
   "symbol": "AMZN",
   "date": "2026-12-15",
   "close": 250.87,
+  "atr_14": 8.4954,
+  "hv_20d": 0.3712,
   "currency": "",
   "skeleton": false,
   "ma": {

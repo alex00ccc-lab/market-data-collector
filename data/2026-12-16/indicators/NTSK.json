@@ -2,6 +2,8 @@
   "symbol": "NTSK",
   "date": "2026-12-15",
   "close": 34.05,
+  "atr_14": 2.4983,
+  "hv_20d": 1.305,
   "currency": "",
   "skeleton": false,
   "ma": {

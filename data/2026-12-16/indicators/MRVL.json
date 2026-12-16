@@ -2,6 +2,8 @@
   "symbol": "MRVL",
   "date": "2026-12-15",
   "close": 149.16,
+  "atr_14": 12.5833,
+  "hv_20d": 1.0184,
   "currency": "",
   "skeleton": false,
   "ma": {

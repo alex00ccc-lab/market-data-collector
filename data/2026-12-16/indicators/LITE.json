@@ -2,6 +2,8 @@
   "symbol": "LITE",
   "date": "2026-12-15",
   "close": 585.28,
+  "atr_14": 51.5597,
+  "hv_20d": 1.0842,
   "currency": "",
   "skeleton": false,
   "ma": {

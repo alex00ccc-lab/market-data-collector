@@ -2,6 +2,8 @@
   "symbol": "SCHD",
   "date": "2026-12-15",
   "close": 33.040001,
+  "atr_14": 0.518,
+  "hv_20d": 0.1772,
   "currency": "",
   "skeleton": false,
   "ma": {

@@ -2,11 +2,13 @@
   "symbol": "VRT",
   "date": "2026-12-15",
   "close": 168.22,
+  "atr_14": 13.6397,
+  "hv_20d": 0.8884,
   "currency": "",
   "skeleton": false,
   "ma": {
     "ma5": 173.32,
-    "ma10": 182.03,
+    "ma10": 182.02,
     "ma20": 182.95,
     "ma60": 210.34,
     "alignment": "bearish"
@@ -16,9 +18,9 @@
     "signal": "bearish"
   },
   "macd": {
-    "diff": -8.6565,
-    "dea": -6.8806,
-    "histogram": -3.5518,
+    "diff": -8.6793,
+    "dea": -6.9122,
+    "histogram": -3.5342,
     "signal": "death_cross"
   },
   "kdj": {
@@ -45,7 +47,7 @@
     "0.0%": 258.1,
     "23.6%": 234.96,
     "38.2%": 220.64,
-    "50.0%": 209.06,
+    "50.0%": 209.07,
     "61.8%": 197.49,
     "78.6%": 181.02,
     "100.0%": 160.03
@@ -65,7 +67,7 @@
     "跌破MA20"
   ],
   "frame": {
-    "avg_dollar_volume": 1098935980.8,
+    "avg_dollar_volume": 1099455008.92,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 226.3812,
-    "avwap_60d": 181.2528,
-    "anchor_idx": 83,
+    "intraday": 238.492,
+    "avwap_60d": 181.2534,
+    "anchor_idx": 103,
     "anchor_date": "2026-11-20"
   }
 }

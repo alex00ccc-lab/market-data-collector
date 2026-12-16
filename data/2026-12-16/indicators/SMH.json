@@ -1,12 +1,14 @@
 {
   "symbol": "SMH",
   "date": "2026-12-15",
-  "close": 409.58,
+  "close": 409.57999,
+  "atr_14": 23.5151,
+  "hv_20d": 0.8368,
   "currency": "",
   "skeleton": false,
   "ma": {
     "ma5": 420.15,
-    "ma10": 431.23,
+    "ma10": 431.24,
     "ma20": 437.27,
     "ma60": 516.58,
     "alignment": "bearish"
@@ -16,9 +18,9 @@
     "signal": "bearish"
   },
   "macd": {
-    "diff": -21.4915,
-    "dea": -20.8577,
-    "histogram": -1.2676,
+    "diff": -21.5171,
+    "dea": -20.8933,
+    "histogram": -1.2476,
     "signal": "death_cross"
   },
   "kdj": {
@@ -65,7 +67,7 @@
     "跌破MA20"
   ],
   "frame": {
-    "avg_dollar_volume": 4841874203.28,
+    "avg_dollar_volume": 4837500033.95,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 521.3635,
-    "avwap_60d": 433.2828,
-    "anchor_idx": 83,
+    "intraday": 534.7951,
+    "avwap_60d": 433.304,
+    "anchor_idx": 103,
     "anchor_date": "2026-11-20"
   }
 }

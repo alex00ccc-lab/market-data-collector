@@ -2,6 +2,8 @@
   "symbol": "SPCX",
   "date": "2026-12-15",
   "close": 149.25,
+  "atr_14": 7.4324,
+  "hv_20d": 0.5674,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -66,7 +68,7 @@
     "触及布林上轨"
   ],
   "frame": {
-    "avg_dollar_volume": 13803862872.23,
+    "avg_dollar_volume": 13815424478.71,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -85,8 +87,8 @@
     }
   },
   "vwap": {
-    "intraday": 140.8734,
-    "avwap_60d": 136.6354,
+    "intraday": 140.8746,
+    "avwap_60d": 136.6418,
     "anchor_idx": 72,
     "anchor_date": "2026-11-05"
   }

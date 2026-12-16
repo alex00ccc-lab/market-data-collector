@@ -2,6 +2,8 @@
   "symbol": "GOOGL",
   "date": "2026-12-15",
   "close": 262.57,
+  "atr_14": 10.075,
+  "hv_20d": 0.4421,
   "currency": "",
   "skeleton": false,
   "ma": {

@@ -1,7 +1,9 @@
 {
   "symbol": "515650",
   "date": "2026-12-16",
-  "close": 1.193,
+  "close": 1.192,
+  "atr_14": 0.0211,
+  "hv_20d": 0.162,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -12,7 +14,7 @@
     "alignment": "bullish"
   },
   "rsi": {
-    "value": 65.9,
+    "value": 65.4,
     "signal": "bullish"
   },
   "macd": {
@@ -22,9 +24,9 @@
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 51.3,
-    "d": 50.4,
-    "j": 52.9,
+    "k": 50.9,
+    "d": 50.3,
+    "j": 52.1,
     "signal": "bullish"
   },
   "bollinger": {
@@ -32,11 +34,11 @@
     "middle": 1.17,
     "lower": 1.12,
     "bandwidth": 8.5,
-    "position": 0.69,
+    "position": 0.68,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 0.5,
+    "ratio": 0.8,
     "signal": "normal"
   },
   "fibonacci": {
@@ -62,7 +64,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 1294077.12,
+    "avg_dollar_volume": 1322111.33,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -81,9 +83,9 @@
     }
   },
   "vwap": {
-    "intraday": 1.0988,
-    "avwap_60d": 1.1295,
-    "anchor_idx": 69,
+    "intraday": 1.0999,
+    "avwap_60d": 1.13,
+    "anchor_idx": 68,
     "anchor_date": "2026-09-29"
   }
 }

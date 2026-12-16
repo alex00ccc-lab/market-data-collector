@@ -2,6 +2,8 @@
   "symbol": "S",
   "date": "2026-12-15",
   "close": 31.83,
+  "atr_14": 1.774,
+  "hv_20d": 0.9017,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -36,7 +38,7 @@
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 0.8,
+    "ratio": 0.9,
     "signal": "normal"
   },
   "fibonacci": {
@@ -65,7 +67,7 @@
     "RSI超买"
   ],
   "frame": {
-    "avg_dollar_volume": 404241566.9,
+    "avg_dollar_volume": 405037199.13,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,8 +86,8 @@
     }
   },
   "vwap": {
-    "intraday": 24.2399,
-    "avwap_60d": 28.444,
+    "intraday": 24.2432,
+    "avwap_60d": 28.4489,
     "anchor_idx": 80,
     "anchor_date": "2026-11-17"
   }

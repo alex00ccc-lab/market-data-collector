@@ -2,6 +2,8 @@
   "symbol": "TSLA",
   "date": "2026-12-15",
   "close": 366.17999,
+  "atr_14": 18.9335,
+  "hv_20d": 0.7075,
   "currency": "",
   "skeleton": false,
   "ma": {

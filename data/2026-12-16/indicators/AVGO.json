@@ -2,6 +2,8 @@
   "symbol": "AVGO",
   "date": "2026-12-15",
   "close": 349.95001,
+  "atr_14": 18.6209,
+  "hv_20d": 0.7131,
   "currency": "",
   "skeleton": false,
   "ma": {

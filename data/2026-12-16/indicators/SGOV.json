@@ -2,6 +2,8 @@
   "symbol": "SGOV",
   "date": "2026-12-15",
   "close": 100.57,
+  "atr_14": 0.0322,
+  "hv_20d": 0.0114,
   "currency": "",
   "skeleton": false,
   "ma": {

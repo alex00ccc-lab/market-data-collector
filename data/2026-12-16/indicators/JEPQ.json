@@ -2,6 +2,8 @@
   "symbol": "JEPQ",
   "date": "2026-12-15",
   "close": 51.83,
+  "atr_14": 1.2497,
+  "hv_20d": 0.3527,
   "currency": "",
   "skeleton": false,
   "ma": {

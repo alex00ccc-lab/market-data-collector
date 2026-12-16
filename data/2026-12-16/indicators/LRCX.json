@@ -2,6 +2,8 @@
   "symbol": "LRCX",
   "date": "2026-12-15",
   "close": 171.27,
+  "atr_14": 13.7921,
+  "hv_20d": 0.8818,
   "currency": "",
   "skeleton": false,
   "ma": {

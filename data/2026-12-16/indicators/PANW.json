@@ -1,7 +1,9 @@
 {
   "symbol": "PANW",
   "date": "2026-12-15",
-  "close": 439.64,
+  "close": 439.64001,
+  "atr_14": 25.4176,
+  "hv_20d": 0.7835,
   "currency": "",
   "skeleton": false,
   "ma": {
@@ -16,9 +18,9 @@
     "signal": "overbought"
   },
   "macd": {
-    "diff": 24.5262,
-    "dea": 24.6343,
-    "histogram": -0.2162,
+    "diff": 24.5205,
+    "dea": 24.6263,
+    "histogram": -0.2116,
     "signal": "death_cross"
   },
   "kdj": {
@@ -65,7 +67,7 @@
     "RSI超买"
   ],
   "frame": {
-    "avg_dollar_volume": 3895615463.5,
+    "avg_dollar_volume": 3897107218.07,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 372.1143,
-    "avwap_60d": 400.3888,
-    "anchor_idx": 80,
+    "intraday": 366.1609,
+    "avwap_60d": 400.4171,
+    "anchor_idx": 100,
     "anchor_date": "2026-11-17"
   }
 }

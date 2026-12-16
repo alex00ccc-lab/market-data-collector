@@ -2,11 +2,13 @@
   "symbol": "XLP",
   "date": "2026-12-15",
   "close": 87.9,
+  "atr_14": 1.4257,
+  "hv_20d": 0.1474,
   "currency": "",
   "skeleton": false,
   "ma": {
     "ma5": 89.51,
-    "ma10": 90.79,
+    "ma10": 90.8,
     "ma20": 90.99,
     "ma60": 87.95,
     "alignment": "bearish"
@@ -16,9 +18,9 @@
     "signal": "oversold"
   },
   "macd": {
-    "diff": -0.0421,
-    "dea": 0.627,
-    "histogram": -1.3382,
+    "diff": -0.0414,
+    "dea": 0.628,
+    "histogram": -1.3388,
     "signal": "death_cross"
   },
   "kdj": {
@@ -67,7 +69,7 @@
     "触及布林下轨"
   ],
   "frame": {
-    "avg_dollar_volume": 1754617928.82,
+    "avg_dollar_volume": 1753744784.24,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +88,9 @@
     }
   },
   "vwap": {
-    "intraday": 87.7512,
-    "avwap_60d": 89.3964,
-    "anchor_idx": 47,
+    "intraday": 87.3067,
+    "avwap_60d": 89.3979,
+    "anchor_idx": 67,
     "anchor_date": "2026-10-01"
   }
 }

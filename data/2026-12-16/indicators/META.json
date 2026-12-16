@@ -2,6 +2,8 @@
   "symbol": "META",
   "date": "2026-12-15",
   "close": 657.72,
+  "atr_14": 26.1678,
+  "hv_20d": 0.499,
   "currency": "",
   "skeleton": false,
   "ma": {

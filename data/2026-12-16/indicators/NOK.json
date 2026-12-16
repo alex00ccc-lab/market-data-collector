@@ -2,6 +2,8 @@
   "symbol": "NOK",
   "date": "2026-12-15",
   "close": 7.45,
+  "atr_14": 0.3642,
+  "hv_20d": 0.6035,
   "currency": "",
   "skeleton": false,
   "ma": {
