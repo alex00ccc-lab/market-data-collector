@@ -1,21 +1,21 @@
 {
   "^VIX": {
     "name": "VIX 恐慌指数",
-    "price": 24.87,
+    "price": 25.4,
     "date": "2026-12-15",
-    "change_pct": 1.06
+    "change_pct": 3.21
   },
   "^TNX": {
     "name": "10年期美债收益率",
-    "price": 4.83,
+    "price": 4.84,
     "date": "2026-12-15",
-    "change_pct": -0.58
+    "change_pct": -0.41
   },
   "^TYX": {
     "name": "30年期美债收益率",
     "price": 5.24,
     "date": "2026-12-15",
-    "change_pct": -0.1
+    "change_pct": 0.02
   },
   "^IRX": {
     "name": "13周国库券收益率",
@@ -25,63 +25,69 @@
   },
   "^FVX": {
     "name": "5年期美债收益率",
-    "price": 4.66,
+    "price": 4.67,
     "date": "2026-12-15",
-    "change_pct": -0.96
+    "change_pct": -0.68
   },
   "^SOX": {
     "name": "费城半导体指数SOX",
-    "price": 8975.16,
+    "price": 8840.19,
     "date": "2026-12-15",
-    "change_pct": 1.0
+    "change_pct": -0.52
   },
   "^IXIC": {
     "name": "纳斯达克综合指数",
-    "price": 23263.2,
+    "price": 23106.43,
     "date": "2026-12-15",
-    "change_pct": -0.2
+    "change_pct": -0.87
   },
   "^KS11": {
     "name": "韩国KOSPI指数",
-    "price": 5131.24,
-    "date": "2026-12-14",
-    "change_pct": 1.32
+    "price": 5046.41,
+    "date": "2026-12-16",
+    "change_pct": -1.65
   },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 81.64,
+    "price": 82.5,
     "date": "2026-12-15",
-    "change_pct": -3.7
+    "change_pct": -2.69
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 105.69,
+    "price": 105.99,
     "date": "2026-12-15",
-    "change_pct": -0.22
+    "change_pct": 0.06
+  },
+  "000001.SS": {
+    "name": "上证指数",
+    "price": 3632.17,
+    "date": "2026-12-16",
+    "change_pct": -0.01
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22332.37,
-    "date": "2026-12-14",
-    "change_pct": 0.47
+    "price": 21938.49,
+    "date": "2026-12-16",
+    "change_pct": -1.76
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 58683.56,
-    "date": "2026-12-14",
-    "change_pct": 1.94
+    "price": 58077.67,
+    "date": "2026-12-16",
+    "change_pct": -1.03
   },
   "^NDX": {
     "name": "纳斯达克100指数",
-    "price": 25929.78,
+    "price": 25728.48,
     "date": "2026-12-15",
-    "change_pct": -0.08
+    "change_pct": -0.86
   },
   "GC=F": {
     "name": "COMEX黄金期货",
-    "price": 3740.7,
+    "price": 3710.9,
     "date": "2026-12-15",
-    "change_pct": 1.38
+    "change_pct": 0.58
   },
   "000688.SS": {
     "name": "科创50指数",
@@ -93,6 +99,6 @@
     "name": "创业板指",
     "price": 2329.16,
     "date": "2026-12-15",
-    "change_pct": 0.0
+    "change_pct": 0.28
   }
 }
