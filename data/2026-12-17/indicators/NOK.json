@@ -1,45 +1,45 @@
 {
   "symbol": "NOK",
-  "date": "2026-12-16",
-  "close": 7.69,
-  "atr_14": 0.3604,
-  "hv_20d": 0.6122,
+  "date": "2026-12-17",
+  "close": 8.025,
+  "atr_14": 0.3589,
+  "hv_20d": 0.6293,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 7.53,
-    "ma10": 7.74,
-    "ma20": 7.66,
-    "ma60": 8.68,
+    "ma5": 7.62,
+    "ma10": 7.72,
+    "ma20": 7.68,
+    "ma60": 8.64,
     "alignment": "mixed"
   },
   "rsi": {
-    "value": 56.9,
+    "value": 57.8,
     "signal": "bullish"
   },
   "macd": {
-    "diff": -0.1895,
-    "dea": -0.1922,
-    "histogram": 0.0054,
+    "diff": -0.1479,
+    "dea": -0.1852,
+    "histogram": 0.0746,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 48.4,
-    "d": 49.5,
-    "j": 46.4,
-    "signal": "bearish"
+    "k": 65.9,
+    "d": 55.3,
+    "j": 87.1,
+    "signal": "bullish"
   },
   "bollinger": {
-    "upper": 8.28,
-    "middle": 7.66,
+    "upper": 8.33,
+    "middle": 7.68,
     "lower": 7.03,
-    "bandwidth": 16.4,
-    "position": 0.53,
+    "bandwidth": 16.8,
+    "position": 0.77,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 1.2,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 10.99,
@@ -63,9 +63,11 @@
     8.44,
     9.31
   ],
-  "risk_flags": [],
+  "risk_flags": [
+    "缩量警示"
+  ],
   "frame": {
-    "avg_dollar_volume": 444046868.6,
+    "avg_dollar_volume": 426125847.78,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -77,16 +79,16 @@
     "overall": "neutral",
     "five_q": {
       "trend": "neutral",
-      "position": "bullish",
-      "structure": "neutral",
+      "position": "neutral",
+      "structure": "bullish",
       "volume": "neutral",
       "momentum": "bullish"
     }
   },
   "vwap": {
-    "intraday": 9.6959,
-    "avwap_60d": 7.6389,
-    "anchor_idx": 102,
+    "intraday": 9.663,
+    "avwap_60d": 7.6392,
+    "anchor_idx": 101,
     "anchor_date": "2026-11-20"
   }
 }

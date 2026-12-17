@@ -1,44 +1,44 @@
 {
   "symbol": "SIVE.ST",
-  "date": "2026-12-16",
-  "close": 12.15999984741211,
-  "atr_14": 1.3769,
-  "hv_20d": 1.2193,
+  "date": "2026-12-17",
+  "close": 14.0600004196167,
+  "atr_14": 1.4325,
+  "hv_20d": 1.3347,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 12.36,
-    "ma10": 12.45,
-    "ma20": 12.41,
-    "ma60": 20.0,
-    "alignment": "bearish"
+    "ma5": 12.58,
+    "ma10": 12.63,
+    "ma20": 12.43,
+    "ma60": 19.69,
+    "alignment": "mixed"
   },
   "rsi": {
-    "value": 50.5,
+    "value": 60.8,
     "signal": "bullish"
   },
   "macd": {
-    "diff": -1.4556,
-    "dea": -1.8584,
-    "histogram": 0.8056,
+    "diff": -1.2404,
+    "dea": -1.752,
+    "histogram": 1.0232,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 45.0,
-    "d": 48.3,
-    "j": 38.4,
-    "signal": "bearish"
+    "k": 64.0,
+    "d": 54.7,
+    "j": 82.6,
+    "signal": "bullish"
   },
   "bollinger": {
-    "upper": 13.74,
-    "middle": 12.41,
-    "lower": 11.08,
-    "bandwidth": 21.4,
-    "position": 0.41,
-    "signal": "below_middle"
+    "upper": 13.84,
+    "middle": 12.43,
+    "lower": 11.02,
+    "bandwidth": 22.7,
+    "position": 1.08,
+    "signal": "upper_band"
   },
   "volume": {
-    "ratio": 1.0,
+    "ratio": 1.2,
     "signal": "normal"
   },
   "fibonacci": {
@@ -64,31 +64,31 @@
     23.12
   ],
   "risk_flags": [
-    "跌破MA20"
+    "触及布林上轨"
   ],
   "frame": {
-    "avg_dollar_volume": 102079534.95,
+    "avg_dollar_volume": 103806747.81,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
     "bullish": 2,
-    "neutral": 1,
-    "bearish": 2,
+    "neutral": 3,
+    "bearish": 0,
     "overall": "neutral",
     "five_q": {
-      "trend": "bearish",
-      "position": "bullish",
-      "structure": "bearish",
+      "trend": "neutral",
+      "position": "neutral",
+      "structure": "bullish",
       "volume": "neutral",
       "momentum": "bullish"
     }
   },
   "vwap": {
-    "intraday": 19.3486,
-    "avwap_60d": 12.4873,
-    "anchor_idx": 50,
+    "intraday": 19.1725,
+    "avwap_60d": 12.5506,
+    "anchor_idx": 49,
     "anchor_date": "2026-11-25"
   }
 }

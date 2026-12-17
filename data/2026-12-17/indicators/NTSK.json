@@ -1,45 +1,45 @@
 {
   "symbol": "NTSK",
-  "date": "2026-12-16",
-  "close": 35.68,
-  "atr_14": 2.4805,
-  "hv_20d": 1.2803,
+  "date": "2026-12-17",
+  "close": 35.645,
+  "atr_14": 2.5399,
+  "hv_20d": 1.2337,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 34.1,
-    "ma10": 35.09,
-    "ma20": 30.71,
-    "ma60": 24.24,
+    "ma5": 34.34,
+    "ma10": 34.95,
+    "ma20": 31.31,
+    "ma60": 24.53,
     "alignment": "mixed"
   },
   "rsi": {
-    "value": 69.0,
+    "value": 66.0,
     "signal": "bullish"
   },
   "macd": {
-    "diff": 3.0876,
-    "dea": 3.3026,
-    "histogram": -0.43,
+    "diff": 3.0614,
+    "dea": 3.3063,
+    "histogram": -0.4898,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 54.7,
-    "d": 51.6,
-    "j": 60.9,
+    "k": 56.1,
+    "d": 52.0,
+    "j": 64.2,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 40.08,
-    "middle": 30.71,
-    "lower": 21.33,
-    "bandwidth": 61.1,
-    "position": 0.77,
+    "upper": 40.31,
+    "middle": 31.31,
+    "lower": 22.31,
+    "bandwidth": 57.5,
+    "position": 0.74,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 0.8,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 37.7,
@@ -63,9 +63,11 @@
     26.52,
     37.21
   ],
-  "risk_flags": [],
+  "risk_flags": [
+    "缩量警示"
+  ],
   "frame": {
-    "avg_dollar_volume": 377748853.99,
+    "avg_dollar_volume": 370766500.61,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 22.7199,
-    "avwap_60d": 26.6392,
-    "anchor_idx": 44,
+    "intraday": 21.5448,
+    "avwap_60d": 26.6487,
+    "anchor_idx": 63,
     "anchor_date": "2026-09-29"
   }
 }

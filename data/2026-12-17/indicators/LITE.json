@@ -2,7 +2,7 @@
   "symbol": "LITE",
   "date": "2026-12-16",
   "close": 630.44,
-  "atr_14": 51.5226,
+  "atr_14": 51.5335,
   "hv_20d": 1.1104,
   "currency": "",
   "skeleton": false,
@@ -18,9 +18,9 @@
     "signal": "overbought"
   },
   "macd": {
-    "diff": -18.9949,
-    "dea": -35.0373,
-    "histogram": 32.0848,
+    "diff": -18.9354,
+    "dea": -34.9548,
+    "histogram": 32.0388,
     "signal": "golden_cross"
   },
   "kdj": {
@@ -67,7 +67,7 @@
     "RSI超买"
   ],
   "frame": {
-    "avg_dollar_volume": 2342531554.08,
+    "avg_dollar_volume": 2343732060.56,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 789.8365,
-    "avwap_60d": 550.815,
-    "anchor_idx": 102,
+    "intraday": 791.799,
+    "avwap_60d": 550.8377,
+    "anchor_idx": 82,
     "anchor_date": "2026-11-20"
   }
 }

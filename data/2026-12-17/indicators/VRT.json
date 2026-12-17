@@ -1,45 +1,45 @@
 {
   "symbol": "VRT",
-  "date": "2026-12-16",
-  "close": 181.13,
-  "atr_14": 13.6479,
-  "hv_20d": 0.9309,
+  "date": "2026-12-17",
+  "close": 191.53,
+  "atr_14": 13.6591,
+  "hv_20d": 0.9498,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 172.54,
-    "ma10": 179.84,
-    "ma20": 182.49,
-    "ma60": 209.14,
-    "alignment": "bearish"
+    "ma5": 176.75,
+    "ma10": 178.44,
+    "ma20": 182.34,
+    "ma60": 208.18,
+    "alignment": "mixed"
   },
   "rsi": {
-    "value": 53.6,
+    "value": 55.7,
     "signal": "bullish"
   },
   "macd": {
-    "diff": -7.8612,
-    "dea": -7.1463,
-    "histogram": -1.4298,
-    "signal": "death_cross"
+    "diff": -6.341,
+    "dea": -7.3039,
+    "histogram": 1.9258,
+    "signal": "golden_cross"
   },
   "kdj": {
-    "k": 49.9,
-    "d": 50.0,
-    "j": 49.8,
-    "signal": "bearish"
+    "k": 62.7,
+    "d": 54.2,
+    "j": 79.6,
+    "signal": "bullish"
   },
   "bollinger": {
-    "upper": 205.91,
-    "middle": 182.49,
-    "lower": 159.06,
-    "bandwidth": 25.7,
-    "position": 0.47,
-    "signal": "below_middle"
+    "upper": 205.5,
+    "middle": 182.34,
+    "lower": 159.18,
+    "bandwidth": 25.4,
+    "position": 0.7,
+    "signal": "above_middle"
   },
   "volume": {
-    "ratio": 1.4,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 258.1,
@@ -47,12 +47,12 @@
     "0.0%": 258.1,
     "23.6%": 234.96,
     "38.2%": 220.64,
-    "50.0%": 209.06,
+    "50.0%": 209.07,
     "61.8%": 197.49,
     "78.6%": 181.02,
     "100.0%": 160.03
   },
-  "trend_strength": "震荡",
+  "trend_strength": "多头",
   "supports": [
     166.24,
     176.73,
@@ -64,31 +64,31 @@
     245.92
   ],
   "risk_flags": [
-    "跌破MA20"
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 1105048749.92,
+    "avg_dollar_volume": 1065216425.13,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
-    "bullish": 1,
-    "neutral": 3,
-    "bearish": 1,
-    "overall": "neutral",
+    "bullish": 3,
+    "neutral": 2,
+    "bearish": 0,
+    "overall": "mildly_bullish",
     "five_q": {
-      "trend": "bearish",
+      "trend": "neutral",
       "position": "bullish",
-      "structure": "neutral",
+      "structure": "bullish",
       "volume": "neutral",
-      "momentum": "neutral"
+      "momentum": "bullish"
     }
   },
   "vwap": {
-    "intraday": 225.4029,
-    "avwap_60d": 181.1313,
-    "anchor_idx": 82,
+    "intraday": 235.222,
+    "avwap_60d": 181.1502,
+    "anchor_idx": 101,
     "anchor_date": "2026-11-20"
   }
 }

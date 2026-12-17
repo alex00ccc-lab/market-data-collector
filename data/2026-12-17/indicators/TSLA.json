@@ -1,45 +1,45 @@
 {
   "symbol": "TSLA",
-  "date": "2026-12-16",
-  "close": 363.56,
-  "atr_14": 18.4878,
-  "hv_20d": 0.7078,
+  "date": "2026-12-17",
+  "close": 376.085,
+  "atr_14": 18.4143,
+  "hv_20d": 0.7177,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 357.87,
-    "ma10": 370.66,
-    "ma20": 381.18,
-    "ma60": 379.05,
+    "ma5": 363.51,
+    "ma10": 365.79,
+    "ma20": 380.8,
+    "ma60": 378.99,
     "alignment": "bearish"
   },
   "rsi": {
-    "value": 44.2,
+    "value": 41.1,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -6.5697,
-    "dea": -0.9637,
-    "histogram": -11.212,
+    "diff": -5.6742,
+    "dea": -2.7083,
+    "histogram": -5.9318,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 41.6,
-    "d": 47.2,
-    "j": 30.3,
-    "signal": "bearish"
+    "k": 62.3,
+    "d": 54.1,
+    "j": 78.6,
+    "signal": "bullish"
   },
   "bollinger": {
-    "upper": 433.65,
-    "middle": 381.18,
-    "lower": 328.71,
-    "bandwidth": 27.5,
-    "position": 0.33,
+    "upper": 433.3,
+    "middle": 380.8,
+    "lower": 328.3,
+    "bandwidth": 27.6,
+    "position": 0.46,
     "signal": "below_middle"
   },
   "volume": {
-    "ratio": 0.8,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 430.5,
@@ -52,11 +52,11 @@
     "78.6%": 357.91,
     "100.0%": 338.15
   },
-  "trend_strength": "空头",
+  "trend_strength": "震荡",
   "supports": [
     343.69,
     345.82,
-    354.72
+    347.87
   ],
   "resistances": [
     397.45,
@@ -64,31 +64,32 @@
     424.76
   ],
   "risk_flags": [
-    "跌破MA20"
+    "跌破MA20",
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 13673974416.27,
+    "avg_dollar_volume": 13162399646.41,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
-    "bullish": 1,
-    "neutral": 1,
-    "bearish": 3,
-    "overall": "mildly_bearish",
+    "bullish": 0,
+    "neutral": 3,
+    "bearish": 2,
+    "overall": "neutral",
     "five_q": {
       "trend": "bearish",
-      "position": "bullish",
-      "structure": "bearish",
+      "position": "neutral",
+      "structure": "neutral",
       "volume": "neutral",
       "momentum": "bearish"
     }
   },
   "vwap": {
-    "intraday": 368.0741,
-    "avwap_60d": 377.1599,
-    "anchor_idx": 91,
+    "intraday": 367.6452,
+    "avwap_60d": 377.1597,
+    "anchor_idx": 90,
     "anchor_date": "2026-11-05"
   }
 }

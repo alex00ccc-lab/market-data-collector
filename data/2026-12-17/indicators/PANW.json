@@ -1,45 +1,45 @@
 {
   "symbol": "PANW",
-  "date": "2026-12-16",
-  "close": 455.27,
-  "atr_14": 25.0016,
-  "hv_20d": 0.7722,
+  "date": "2026-12-17",
+  "close": 458.76,
+  "atr_14": 23.9956,
+  "hv_20d": 0.7182,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 440.8,
-    "ma10": 451.46,
-    "ma20": 409.75,
-    "ma60": 381.86,
+    "ma5": 444.72,
+    "ma10": 451.15,
+    "ma20": 415.69,
+    "ma60": 382.95,
     "alignment": "mixed"
   },
   "rsi": {
-    "value": 72.7,
+    "value": 71.8,
     "signal": "overbought"
   },
   "macd": {
-    "diff": 24.7898,
-    "dea": 25.6708,
-    "histogram": -1.762,
+    "diff": 24.9963,
+    "dea": 26.1266,
+    "histogram": -2.2606,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 52.4,
-    "d": 50.8,
-    "j": 55.6,
+    "k": 54.3,
+    "d": 51.4,
+    "j": 60.1,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 501.37,
-    "middle": 409.75,
-    "lower": 318.13,
-    "bandwidth": 44.7,
-    "position": 0.75,
+    "upper": 503.78,
+    "middle": 415.69,
+    "lower": 327.61,
+    "bandwidth": 42.4,
+    "position": 0.74,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 1.1,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 481.24,
@@ -64,10 +64,11 @@
     471.11
   ],
   "risk_flags": [
-    "RSI超买"
+    "RSI超买",
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 3953994588.11,
+    "avg_dollar_volume": 3663782523.4,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +87,9 @@
     }
   },
   "vwap": {
-    "intraday": 373.3862,
-    "avwap_60d": 402.3065,
-    "anchor_idx": 79,
+    "intraday": 368.1834,
+    "avwap_60d": 402.3488,
+    "anchor_idx": 98,
     "anchor_date": "2026-11-17"
   }
 }
