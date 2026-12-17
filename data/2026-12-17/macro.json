@@ -1,9 +1,9 @@
 {
   "^VIX": {
     "name": "VIX 恐慌指数",
-    "price": 23.49,
+    "price": 23.77,
     "date": "2026-12-16",
-    "change_pct": -7.52
+    "change_pct": -6.42
   },
   "^TNX": {
     "name": "10年期美债收益率",
@@ -27,61 +27,67 @@
     "name": "5年期美债收益率",
     "price": 4.72,
     "date": "2026-12-16",
-    "change_pct": 1.03
+    "change_pct": 1.11
   },
   "^SOX": {
     "name": "费城半导体指数SOX",
-    "price": 9333.4,
+    "price": 9369.93,
     "date": "2026-12-16",
-    "change_pct": 5.58
+    "change_pct": 5.99
   },
   "^IXIC": {
     "name": "纳斯达克综合指数",
-    "price": 23471.76,
+    "price": 23448.5,
     "date": "2026-12-16",
-    "change_pct": 1.58
+    "change_pct": 1.48
   },
   "^KS11": {
     "name": "韩国KOSPI指数",
-    "price": 5010.04,
-    "date": "2026-12-15",
-    "change_pct": -2.36
+    "price": 5129.74,
+    "date": "2026-12-17",
+    "change_pct": 1.79
   },
   "BZ=F": {
     "name": "布伦特原油期货",
-    "price": 84.81,
+    "price": 86.43,
     "date": "2026-12-16",
-    "change_pct": 1.97
+    "change_pct": 3.92
   },
   "DX-Y.NYB": {
     "name": "美元指数DXY",
-    "price": 106.62,
+    "price": 106.48,
     "date": "2026-12-16",
-    "change_pct": 0.85
+    "change_pct": 0.72
+  },
+  "000001.SS": {
+    "name": "上证指数",
+    "price": 3617.75,
+    "date": "2026-12-17",
+    "change_pct": -0.12
   },
   "^HSI": {
     "name": "恒生指数",
-    "price": 22126.36,
-    "date": "2026-12-15",
-    "change_pct": -0.92
+    "price": 21916.82,
+    "date": "2026-12-17",
+    "change_pct": -0.18
   },
   "^N225": {
     "name": "日经225指数",
-    "price": 58198.21,
-    "date": "2026-12-15",
-    "change_pct": -0.83
+    "price": 59612.34,
+    "date": "2026-12-17",
+    "change_pct": 2.72
   },
   "^NDX": {
     "name": "纳斯达克100指数",
-    "price": 26255.62,
+    "price": 26252.68,
     "date": "2026-12-16",
-    "change_pct": 2.05
+    "change_pct": 2.04
   },
   "GC=F": {
     "name": "COMEX黄金期货",
-    "price": 3661.6,
+    "price": 3699.3,
     "date": "2026-12-16",
-    "change_pct": -2.05
+    "change_pct": -1.04
   },
   "000688.SS": {
     "name": "科创50指数",
@@ -93,6 +99,6 @@
     "name": "创业板指",
     "price": 2359.21,
     "date": "2026-12-16",
-    "change_pct": 0.0
+    "change_pct": 1.29
   }
 }
