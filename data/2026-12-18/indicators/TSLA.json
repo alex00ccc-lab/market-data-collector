@@ -1,45 +1,45 @@
 {
   "symbol": "TSLA",
-  "date": "2026-12-17",
-  "close": 376.029999,
-  "atr_14": 18.4222,
-  "hv_20d": 0.7176,
+  "date": "2026-12-18",
+  "close": 386.28,
+  "atr_14": 18.3578,
+  "hv_20d": 0.7178,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 363.5,
-    "ma10": 365.79,
-    "ma20": 380.8,
-    "ma60": 378.98,
-    "alignment": "bearish"
+    "ma5": 370.92,
+    "ma10": 363.35,
+    "ma20": 381.39,
+    "ma60": 379.12,
+    "alignment": "mixed"
   },
   "rsi": {
-    "value": 41.1,
+    "value": 39.6,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -5.6786,
-    "dea": -2.7088,
-    "histogram": -5.9396,
+    "diff": -4.0977,
+    "dea": -3.8837,
+    "histogram": -0.428,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 62.1,
-    "d": 54.0,
-    "j": 78.3,
+    "k": 62.5,
+    "d": 54.2,
+    "j": 79.3,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 433.3,
-    "middle": 380.8,
-    "lower": 328.29,
-    "bandwidth": 27.6,
-    "position": 0.45,
-    "signal": "below_middle"
+    "upper": 433.86,
+    "middle": 381.39,
+    "lower": 328.92,
+    "bandwidth": 27.5,
+    "position": 0.55,
+    "signal": "above_middle"
   },
   "volume": {
-    "ratio": 0.8,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 430.5,
@@ -64,10 +64,10 @@
     424.76
   ],
   "risk_flags": [
-    "跌破MA20"
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 13658271213.1,
+    "avg_dollar_volume": 13167615549.1,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -78,17 +78,17 @@
     "bearish": 2,
     "overall": "neutral",
     "five_q": {
-      "trend": "bearish",
-      "position": "neutral",
+      "trend": "neutral",
+      "position": "bearish",
       "structure": "neutral",
       "volume": "neutral",
       "momentum": "bearish"
     }
   },
   "vwap": {
-    "intraday": 367.6943,
-    "avwap_60d": 377.1322,
-    "anchor_idx": 90,
+    "intraday": 367.2161,
+    "avwap_60d": 377.1343,
+    "anchor_idx": 89,
     "anchor_date": "2026-11-05"
   }
 }

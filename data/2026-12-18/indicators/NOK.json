@@ -1,45 +1,45 @@
 {
   "symbol": "NOK",
-  "date": "2026-12-17",
-  "close": 8.15,
-  "atr_14": 0.3696,
-  "hv_20d": 0.6446,
+  "date": "2026-12-18",
+  "close": 8.175,
+  "atr_14": 0.3579,
+  "hv_20d": 0.6419,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 7.65,
-    "ma10": 7.73,
-    "ma20": 7.68,
-    "ma60": 8.64,
-    "alignment": "mixed"
+    "ma5": 7.79,
+    "ma10": 7.75,
+    "ma20": 7.72,
+    "ma60": 8.6,
+    "alignment": "bullish"
   },
   "rsi": {
-    "value": 59.5,
+    "value": 54.9,
     "signal": "bullish"
   },
   "macd": {
-    "diff": -0.138,
-    "dea": -0.1841,
-    "histogram": 0.0922,
+    "diff": -0.094,
+    "dea": -0.1718,
+    "histogram": 0.1556,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 65.4,
-    "d": 55.1,
-    "j": 85.9,
+    "k": 64.6,
+    "d": 54.9,
+    "j": 84.2,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 8.35,
-    "middle": 7.68,
-    "lower": 7.02,
-    "bandwidth": 17.2,
-    "position": 0.85,
+    "upper": 8.41,
+    "middle": 7.72,
+    "lower": 7.03,
+    "bandwidth": 17.9,
+    "position": 0.83,
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 1.0,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 10.99,
@@ -52,7 +52,7 @@
     "78.6%": 7.7,
     "100.0%": 6.81
   },
-  "trend_strength": "震荡",
+  "trend_strength": "多头",
   "supports": [
     6.88,
     7.46,
@@ -63,20 +63,22 @@
     8.44,
     9.31
   ],
-  "risk_flags": [],
+  "risk_flags": [
+    "缩量警示"
+  ],
   "frame": {
-    "avg_dollar_volume": 448314054.5,
+    "avg_dollar_volume": 429113333.05,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
-    "bullish": 2,
-    "neutral": 2,
+    "bullish": 3,
+    "neutral": 1,
     "bearish": 1,
-    "overall": "neutral",
+    "overall": "mildly_bullish",
     "five_q": {
-      "trend": "neutral",
+      "trend": "bullish",
       "position": "bearish",
       "structure": "bullish",
       "volume": "neutral",
@@ -84,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 9.6535,
-    "avwap_60d": 7.66,
-    "anchor_idx": 101,
+    "intraday": 9.6321,
+    "avwap_60d": 7.6607,
+    "anchor_idx": 100,
     "anchor_date": "2026-11-20"
   }
 }

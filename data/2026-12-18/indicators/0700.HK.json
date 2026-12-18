@@ -1,45 +1,45 @@
 {
   "symbol": "0700.HK",
   "date": "2026-12-18",
-  "close": 340.8,
-  "atr_14": 10.269,
+  "close": 341.0,
+  "atr_14": 10.3691,
   "hv_20d": 0.248,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 344.36,
-    "ma10": 345.46,
-    "ma20": 345.05,
+    "ma5": 344.4,
+    "ma10": 345.48,
+    "ma20": 345.06,
     "ma60": 385.25,
     "alignment": "bearish"
   },
   "rsi": {
-    "value": 34.7,
+    "value": 34.8,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -9.5666,
-    "dea": -11.607,
-    "histogram": 4.0808,
+    "diff": -9.5511,
+    "dea": -11.6058,
+    "histogram": 4.1094,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 38.9,
-    "d": 46.3,
-    "j": 24.2,
+    "k": 39.3,
+    "d": 46.4,
+    "j": 25.0,
     "signal": "bearish"
   },
   "bollinger": {
-    "upper": 356.37,
-    "middle": 345.05,
-    "lower": 333.73,
+    "upper": 356.36,
+    "middle": 345.06,
+    "lower": 333.76,
     "bandwidth": 6.6,
-    "position": 0.31,
+    "position": 0.32,
     "signal": "below_middle"
   },
   "volume": {
-    "ratio": 0.4,
-    "signal": "shrink"
+    "ratio": 1.2,
+    "signal": "normal"
   },
   "fibonacci": {
     "high": 447.0,
@@ -64,11 +64,10 @@
     451.6
   ],
   "risk_flags": [
-    "跌破MA20",
-    "缩量警示"
+    "跌破MA20"
   ],
   "frame": {
-    "avg_dollar_volume": 7426859688.44,
+    "avg_dollar_volume": 7645017935.42,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -87,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 421.9169,
-    "avwap_60d": 344.6527,
-    "anchor_idx": 110,
+    "intraday": 421.5038,
+    "avwap_60d": 344.5043,
+    "anchor_idx": 109,
     "anchor_date": "2026-12-04"
   }
 }

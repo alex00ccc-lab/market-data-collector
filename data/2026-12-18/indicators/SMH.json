@@ -2,7 +2,7 @@
   "symbol": "SMH",
   "date": "2026-12-17",
   "close": 468.28,
-  "atr_14": 24.6481,
+  "atr_14": 24.6451,
   "hv_20d": 0.911,
   "currency": "",
   "skeleton": false,
@@ -18,9 +18,9 @@
     "signal": "bullish"
   },
   "macd": {
-    "diff": -15.2713,
-    "dea": -20.3379,
-    "histogram": 10.1332,
+    "diff": -15.26,
+    "dea": -20.3222,
+    "histogram": 10.1244,
     "signal": "golden_cross"
   },
   "kdj": {
@@ -65,7 +65,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 4970481623.56,
+    "avg_dollar_volume": 4979011298.91,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +84,9 @@
     }
   },
   "vwap": {
-    "intraday": 531.2876,
-    "avwap_60d": 434.9299,
-    "anchor_idx": 101,
+    "intraday": 517.9607,
+    "avwap_60d": 434.9732,
+    "anchor_idx": 81,
     "anchor_date": "2026-11-20"
   }
 }

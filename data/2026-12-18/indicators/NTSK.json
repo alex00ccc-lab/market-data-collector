@@ -1,8 +1,8 @@
 {
   "symbol": "NTSK",
   "date": "2026-12-17",
-  "close": 36.040001,
-  "atr_14": 2.5649,
+  "close": 36.04,
+  "atr_14": 2.5655,
   "hv_20d": 1.2315,
   "currency": "",
   "skeleton": false,
@@ -18,9 +18,9 @@
     "signal": "bullish"
   },
   "macd": {
-    "diff": 3.0929,
-    "dea": 3.3098,
-    "histogram": -0.4338,
+    "diff": 3.0924,
+    "dea": 3.309,
+    "histogram": -0.4332,
     "signal": "death_cross"
   },
   "kdj": {
@@ -38,7 +38,7 @@
     "signal": "above_middle"
   },
   "volume": {
-    "ratio": 1.0,
+    "ratio": 1.1,
     "signal": "normal"
   },
   "fibonacci": {
@@ -65,7 +65,7 @@
   ],
   "risk_flags": [],
   "frame": {
-    "avg_dollar_volume": 394427193.29,
+    "avg_dollar_volume": 394870848.35,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -84,9 +84,9 @@
     }
   },
   "vwap": {
-    "intraday": 21.7629,
-    "avwap_60d": 26.8846,
-    "anchor_idx": 63,
+    "intraday": 23.0,
+    "avwap_60d": 26.8882,
+    "anchor_idx": 43,
     "anchor_date": "2026-09-29"
   }
 }

@@ -1,73 +1,74 @@
 {
   "symbol": "MSFT",
-  "date": "2026-12-17",
-  "close": 439.2,
-  "atr_14": 15.544,
-  "hv_20d": 0.3631,
+  "date": "2026-12-18",
+  "close": 448.30999755859375,
+  "atr_14": 15.157,
+  "hv_20d": 0.3721,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 430.37,
-    "ma10": 443.68,
-    "ma20": 464.87,
-    "ma60": 505.36,
+    "ma5": 432.05,
+    "ma10": 443.51,
+    "ma20": 462.37,
+    "ma60": 503.88,
     "alignment": "bearish"
   },
   "rsi": {
-    "value": 31.3,
+    "value": 36.8,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -21.6661,
-    "dea": -18.6733,
-    "histogram": -5.9856,
+    "diff": -19.8064,
+    "dea": -18.8445,
+    "histogram": -1.9238,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 44.9,
-    "d": 48.3,
-    "j": 38.1,
+    "k": 50.0,
+    "d": 50.0,
+    "j": 50.1,
     "signal": "bearish"
   },
   "bollinger": {
-    "upper": 515.18,
-    "middle": 464.87,
-    "lower": 414.55,
-    "bandwidth": 21.6,
-    "position": 0.24,
+    "upper": 510.72,
+    "middle": 462.37,
+    "lower": 414.02,
+    "bandwidth": 20.9,
+    "position": 0.35,
     "signal": "below_middle"
   },
   "volume": {
-    "ratio": 1.2,
-    "signal": "normal"
+    "ratio": 0.3,
+    "signal": "shrink"
   },
   "fibonacci": {
-    "high": 559.15,
+    "high": 558.07,
     "low": 418.67,
-    "0.0%": 559.15,
-    "23.6%": 526.0,
-    "38.2%": 505.49,
-    "50.0%": 488.91,
-    "61.8%": 472.33,
-    "78.6%": 448.73,
+    "0.0%": 558.07,
+    "23.6%": 525.17,
+    "38.2%": 504.82,
+    "50.0%": 488.37,
+    "61.8%": 471.92,
+    "78.6%": 448.5,
     "100.0%": 418.67
   },
   "trend_strength": "空头",
   "supports": [
     484.52,
-    507.12,
-    521.08
+    506.14,
+    520.08
   ],
   "resistances": [
     476.88,
-    543.45,
-    555.8
+    542.4,
+    554.73
   ],
   "risk_flags": [
-    "跌破MA20"
+    "跌破MA20",
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 13214497766.69,
+    "avg_dollar_volume": 12726992267.41,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +87,9 @@
     }
   },
   "vwap": {
-    "intraday": 496.0751,
-    "avwap_60d": 429.1539,
-    "anchor_idx": 97,
+    "intraday": 503.0702,
+    "avwap_60d": 430.8518,
+    "anchor_idx": 61,
     "anchor_date": "2026-12-15"
   }
 }

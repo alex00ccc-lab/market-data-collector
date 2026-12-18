@@ -67,7 +67,7 @@
     "触及布林上轨"
   ],
   "frame": {
-    "avg_dollar_volume": 9969181331.09,
+    "avg_dollar_volume": 9971991322.97,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,8 +86,8 @@
     }
   },
   "vwap": {
-    "intraday": 645.5365,
-    "avwap_60d": 638.4886,
+    "intraday": 645.5388,
+    "avwap_60d": 638.5055,
     "anchor_idx": 81,
     "anchor_date": "2026-11-20"
   }

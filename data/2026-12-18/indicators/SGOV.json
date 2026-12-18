@@ -1,58 +1,58 @@
 {
   "symbol": "SGOV",
-  "date": "2026-12-17",
-  "close": 100.58,
-  "atr_14": 0.0291,
-  "hv_20d": 0.0114,
+  "date": "2026-12-18",
+  "close": 100.29,
+  "atr_14": 0.0477,
+  "hv_20d": 0.0151,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 100.57,
-    "ma10": 100.53,
-    "ma20": 100.56,
+    "ma5": 100.52,
+    "ma10": 100.51,
+    "ma20": 100.54,
     "ma60": 100.56,
-    "alignment": "mixed"
+    "alignment": "bearish"
   },
   "rsi": {
-    "value": 36.7,
-    "signal": "bearish"
+    "value": 23.1,
+    "signal": "oversold"
   },
   "macd": {
-    "diff": -0.0031,
+    "diff": -0.0234,
     "dea": -0.0174,
-    "histogram": 0.0286,
-    "signal": "golden_cross"
+    "histogram": -0.012,
+    "signal": "death_cross"
   },
   "kdj": {
-    "k": 63.9,
-    "d": 54.6,
-    "j": 82.4,
-    "signal": "bullish"
+    "k": 33.3,
+    "d": 44.4,
+    "j": 11.1,
+    "signal": "bearish"
   },
   "bollinger": {
-    "upper": 100.75,
-    "middle": 100.56,
-    "lower": 100.37,
+    "upper": 100.76,
+    "middle": 100.54,
+    "lower": 100.32,
     "bandwidth": 0.4,
-    "position": 0.56,
-    "signal": "above_middle"
+    "position": -0.08,
+    "signal": "lower_band"
   },
   "volume": {
-    "ratio": 1.2,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 100.74,
-    "low": 100.4,
+    "low": 100.29,
     "0.0%": 100.74,
-    "23.6%": 100.66,
-    "38.2%": 100.61,
-    "50.0%": 100.57,
-    "61.8%": 100.53,
-    "78.6%": 100.47,
-    "100.0%": 100.4
+    "23.6%": 100.63,
+    "38.2%": 100.57,
+    "50.0%": 100.52,
+    "61.8%": 100.46,
+    "78.6%": 100.39,
+    "100.0%": 100.29
   },
-  "trend_strength": "震荡",
+  "trend_strength": "空头",
   "supports": [
     100.4,
     100.41,
@@ -62,30 +62,35 @@
     100.71,
     100.73
   ],
-  "risk_flags": [],
+  "risk_flags": [
+    "RSI超卖",
+    "跌破MA20",
+    "缩量警示",
+    "触及布林下轨"
+  ],
   "frame": {
-    "avg_dollar_volume": 2868795267.39,
+    "avg_dollar_volume": 2723381620.96,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
   },
   "resonance": {
-    "bullish": 1,
-    "neutral": 4,
-    "bearish": 0,
-    "overall": "neutral",
+    "bullish": 0,
+    "neutral": 2,
+    "bearish": 3,
+    "overall": "mildly_bearish",
     "five_q": {
-      "trend": "neutral",
+      "trend": "bearish",
       "position": "neutral",
-      "structure": "bullish",
+      "structure": "bearish",
       "volume": "neutral",
-      "momentum": "neutral"
+      "momentum": "bearish"
     }
   },
   "vwap": {
-    "intraday": 100.5515,
-    "avwap_60d": 100.4986,
-    "anchor_idx": 107,
-    "anchor_date": "2026-12-01"
+    "intraday": 100.5501,
+    "avwap_60d": 100.2917,
+    "anchor_idx": 119,
+    "anchor_date": "2026-12-18"
   }
 }
