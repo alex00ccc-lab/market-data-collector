@@ -1,0 +1,17 @@
+{
+  "symbol": "PANW",
+  "date": "2026-12-19",
+  "underlying_price": 501.25,
+  "max_pain": 350,
+  "call_wall": 380,
+  "call_wall_oi": 3678,
+  "put_wall": 310,
+  "put_wall_oi": 3963,
+  "atm_iv": 0.9018,
+  "hv_20d": 0.7202,
+  "iv_hv_gap": 0.1816,
+  "expiration": "2026-12-19",
+  "dte": 1,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-19T12:24:21.903417+08:00"
+}

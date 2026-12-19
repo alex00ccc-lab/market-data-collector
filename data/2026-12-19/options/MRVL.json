@@ -1,0 +1,17 @@
+{
+  "symbol": "MRVL",
+  "date": "2026-12-19",
+  "underlying_price": 176.69,
+  "max_pain": 150,
+  "call_wall": 160,
+  "call_wall_oi": 13103,
+  "put_wall": 145,
+  "put_wall_oi": 13394,
+  "atm_iv": 1.0511,
+  "hv_20d": 1.1034,
+  "iv_hv_gap": -0.0524,
+  "expiration": "2026-12-19",
+  "dte": 1,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-19T12:24:19.267759+08:00"
+}
