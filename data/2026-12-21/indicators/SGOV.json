@@ -1,0 +1,95 @@
+{
+  "symbol": "SGOV",
+  "date": "2026-12-18",
+  "close": 100.29,
+  "atr_14": 0.0485,
+  "hv_20d": 0.0151,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 100.52,
+    "ma10": 100.51,
+    "ma20": 100.54,
+    "ma60": 100.56,
+    "alignment": "bearish"
+  },
+  "rsi": {
+    "value": 23.1,
+    "signal": "oversold"
+  },
+  "macd": {
+    "diff": -0.0234,
+    "dea": -0.0174,
+    "histogram": -0.012,
+    "signal": "death_cross"
+  },
+  "kdj": {
+    "k": 34.4,
+    "d": 44.8,
+    "j": 13.6,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 100.76,
+    "middle": 100.54,
+    "lower": 100.32,
+    "bandwidth": 0.4,
+    "position": -0.08,
+    "signal": "lower_band"
+  },
+  "volume": {
+    "ratio": 1.3,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 100.74,
+    "low": 100.28,
+    "0.0%": 100.74,
+    "23.6%": 100.63,
+    "38.2%": 100.56,
+    "50.0%": 100.51,
+    "61.8%": 100.46,
+    "78.6%": 100.38,
+    "100.0%": 100.28
+  },
+  "trend_strength": "空头",
+  "supports": [
+    100.4,
+    100.41,
+    100.43
+  ],
+  "resistances": [
+    100.71,
+    100.73
+  ],
+  "risk_flags": [
+    "RSI超卖",
+    "跌破MA20",
+    "触及布林下轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 2905951490.3,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 0,
+    "neutral": 2,
+    "bearish": 3,
+    "overall": "mildly_bearish",
+    "five_q": {
+      "trend": "bearish",
+      "position": "neutral",
+      "structure": "bearish",
+      "volume": "neutral",
+      "momentum": "bearish"
+    }
+  },
+  "vwap": {
+    "intraday": 100.5468,
+    "avwap_60d": 100.29,
+    "anchor_idx": 119,
+    "anchor_date": "2026-12-18"
+  }
+}
