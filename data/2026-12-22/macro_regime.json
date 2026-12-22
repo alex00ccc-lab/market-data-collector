@@ -13,7 +13,7 @@
           "watch": "利差平坦；若跌破 -0.20 → 🔴"
         },
         "BAMLH0A0HYM2": {
-          "value": 3.65,
+          "value": 3.57,
           "light": "🟢",
           "trend": "tightening",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
@@ -64,5 +64,5 @@
     "Brent": 90.73
   },
   "source": "fred",
-  "timestamp": "2026-12-22T22:54:50.972702+08:00"
+  "timestamp": "2026-12-23T00:31:41.250554+08:00"
 }
