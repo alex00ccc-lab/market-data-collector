@@ -1,45 +1,45 @@
 {
   "symbol": "META",
-  "date": "2026-12-21",
-  "close": 722.49,
-  "atr_14": 25.4352,
-  "hv_20d": 0.4274,
+  "date": "2026-12-22",
+  "close": 729.605,
+  "atr_14": 24.1799,
+  "hv_20d": 0.3824,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 694.88,
-    "ma10": 678.2,
-    "ma20": 651.99,
-    "ma60": 662.73,
+    "ma5": 709.25,
+    "ma10": 685.1,
+    "ma20": 658.59,
+    "ma60": 662.97,
     "alignment": "bullish"
   },
   "rsi": {
-    "value": 68.6,
-    "signal": "bullish"
+    "value": 70.2,
+    "signal": "overbought"
   },
   "macd": {
-    "diff": 18.5498,
-    "dea": 8.9167,
-    "histogram": 19.2662,
+    "diff": 21.304,
+    "dea": 11.0538,
+    "histogram": 20.5004,
     "signal": "golden_cross"
   },
   "kdj": {
-    "k": 62.0,
-    "d": 54.0,
-    "j": 78.1,
+    "k": 64.4,
+    "d": 54.8,
+    "j": 83.6,
     "signal": "bullish"
   },
   "bollinger": {
-    "upper": 721.57,
-    "middle": 651.99,
-    "lower": 582.41,
-    "bandwidth": 21.3,
-    "position": 1.01,
+    "upper": 731.26,
+    "middle": 658.59,
+    "lower": 585.92,
+    "bandwidth": 22.1,
+    "position": 0.99,
     "signal": "upper_band"
   },
   "volume": {
-    "ratio": 0.9,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 771.27,
@@ -47,7 +47,7 @@
     "0.0%": 771.27,
     "23.6%": 721.1,
     "38.2%": 690.06,
-    "50.0%": 664.97,
+    "50.0%": 664.98,
     "61.8%": 639.89,
     "78.6%": 604.17,
     "100.0%": 558.68
@@ -64,10 +64,12 @@
     777.59
   ],
   "risk_flags": [
+    "RSI超买",
+    "缩量警示",
     "触及布林上轨"
   ],
   "frame": {
-    "avg_dollar_volume": 10001061866.52,
+    "avg_dollar_volume": 9440599494.3,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +88,9 @@
     }
   },
   "vwap": {
-    "intraday": 649.9296,
-    "avwap_60d": 646.5778,
-    "anchor_idx": 79,
+    "intraday": 645.3324,
+    "avwap_60d": 646.6054,
+    "anchor_idx": 98,
     "anchor_date": "2026-11-20"
   }
 }

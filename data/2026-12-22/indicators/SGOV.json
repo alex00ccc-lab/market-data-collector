@@ -1,45 +1,45 @@
 {
   "symbol": "SGOV",
-  "date": "2026-12-21",
-  "close": 100.3,
-  "atr_14": 0.0457,
+  "date": "2026-12-22",
+  "close": 100.305,
+  "atr_14": 0.0432,
   "hv_20d": 0.015,
   "currency": "",
   "skeleton": false,
   "ma": {
-    "ma5": 100.46,
-    "ma10": 100.49,
-    "ma20": 100.53,
-    "ma60": 100.55,
+    "ma5": 100.41,
+    "ma10": 100.47,
+    "ma20": 100.51,
+    "ma60": 100.54,
     "alignment": "bearish"
   },
   "rsi": {
-    "value": 39.6,
+    "value": 37.6,
     "signal": "bearish"
   },
   "macd": {
-    "diff": -0.0382,
-    "dea": -0.0189,
-    "histogram": -0.0386,
+    "diff": -0.0489,
+    "dea": -0.0215,
+    "histogram": -0.0548,
     "signal": "death_cross"
   },
   "kdj": {
-    "k": 35.5,
-    "d": 45.2,
-    "j": 16.1,
+    "k": 36.0,
+    "d": 45.3,
+    "j": 17.4,
     "signal": "bearish"
   },
   "bollinger": {
     "upper": 100.76,
-    "middle": 100.53,
-    "lower": 100.29,
+    "middle": 100.51,
+    "lower": 100.26,
     "bandwidth": 0.5,
-    "position": 0.03,
+    "position": 0.09,
     "signal": "lower_band"
   },
   "volume": {
-    "ratio": 0.9,
-    "signal": "normal"
+    "ratio": 0.0,
+    "signal": "shrink"
   },
   "fibonacci": {
     "high": 100.74,
@@ -64,10 +64,10 @@
   ],
   "risk_flags": [
     "跌破MA20",
-    "触及布林下轨"
+    "缩量警示"
   ],
   "frame": {
-    "avg_dollar_volume": 2812383675.3,
+    "avg_dollar_volume": 2624319033.86,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,9 +86,9 @@
     }
   },
   "vwap": {
-    "intraday": 100.5464,
+    "intraday": 100.5473,
     "avwap_60d": 100.2929,
-    "anchor_idx": 118,
+    "anchor_idx": 117,
     "anchor_date": "2026-12-18"
   }
 }

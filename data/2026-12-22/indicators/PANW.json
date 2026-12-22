@@ -67,7 +67,7 @@
     "RSI超买"
   ],
   "frame": {
-    "avg_dollar_volume": 3795613307.46,
+    "avg_dollar_volume": 3798646190.56,
     "pe_percentile_5y": null,
     "sector_momentum_30d": 0.0,
     "sector_ma_disparity": 0.0
@@ -86,8 +86,8 @@
     }
   },
   "vwap": {
-    "intraday": 379.6045,
-    "avwap_60d": 412.5619,
+    "intraday": 379.6245,
+    "avwap_60d": 412.604,
     "anchor_idx": 76,
     "anchor_date": "2026-11-17"
   }
