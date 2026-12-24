@@ -1,0 +1,92 @@
+{
+  "symbol": "SMH",
+  "date": "2026-12-23",
+  "close": 451.68,
+  "atr_14": 23.1248,
+  "hv_20d": 0.6008,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 460.07,
+    "ma10": 439.76,
+    "ma20": 441.19,
+    "ma60": 501.74,
+    "alignment": "mixed"
+  },
+  "rsi": {
+    "value": 45.8,
+    "signal": "bearish"
+  },
+  "macd": {
+    "diff": -6.9734,
+    "dea": -14.8574,
+    "histogram": 15.768,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 56.2,
+    "d": 52.1,
+    "j": 64.4,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 480.75,
+    "middle": 441.19,
+    "lower": 401.63,
+    "bandwidth": 17.9,
+    "position": 0.63,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 0.7,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 639.47,
+    "low": 393.88,
+    "0.0%": 639.47,
+    "23.6%": 581.51,
+    "38.2%": 545.65,
+    "50.0%": 516.67,
+    "61.8%": 487.7,
+    "78.6%": 446.44,
+    "100.0%": 393.88
+  },
+  "trend_strength": "震荡",
+  "supports": [
+    400.06,
+    409.58,
+    447.73
+  ],
+  "resistances": [
+    469.17,
+    506.96,
+    567.67
+  ],
+  "risk_flags": [],
+  "frame": {
+    "avg_dollar_volume": 4307076886.11,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 2,
+    "neutral": 3,
+    "bearish": 0,
+    "overall": "neutral",
+    "five_q": {
+      "trend": "neutral",
+      "position": "bullish",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "neutral"
+    }
+  },
+  "vwap": {
+    "intraday": 514.7461,
+    "avwap_60d": 437.7342,
+    "anchor_idx": 77,
+    "anchor_date": "2026-11-20"
+  }
+}
