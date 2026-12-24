@@ -1,0 +1,255 @@
+{
+  "run_at": "2026-12-25T00:10:57.997200+08:00",
+  "date": "2026-12-25",
+  "symbols_attempted": 28,
+  "symbols_succeeded": 3,
+  "symbols_stale": 0,
+  "symbols_skipped": 25,
+  "symbols_failed": [],
+  "errors": [],
+  "skipped": [
+    "3441.HK (HK: market closed or not in fetch window)",
+    "9992.HK (HK: market closed or not in fetch window)",
+    "1548.HK (HK: market closed or not in fetch window)",
+    "NOK (US: market closed or not in fetch window)",
+    "SGOV (US: market closed or not in fetch window)",
+    "TSLA (US: market closed or not in fetch window)",
+    "LRCX (US: market closed or not in fetch window)",
+    "SCHD (US: market closed or not in fetch window)",
+    "AVGO (US: market closed or not in fetch window)",
+    "JEPQ (US: market closed or not in fetch window)",
+    "INTC (US: market closed or not in fetch window)",
+    "GOOGL (US: market closed or not in fetch window)",
+    "MSFT (US: market closed or not in fetch window)",
+    "META (US: market closed or not in fetch window)",
+    "AMZN (US: market closed or not in fetch window)",
+    "LITE (US: market closed or not in fetch window)",
+    "MRVL (US: market closed or not in fetch window)",
+    "S (US: market closed or not in fetch window)",
+    "NTSK (US: market closed or not in fetch window)",
+    "SPCX (US: market closed or not in fetch window)",
+    "SMH (US: market closed or not in fetch window)",
+    "XLP (US: market closed or not in fetch window)",
+    "PANW (US: market closed or not in fetch window)",
+    "VRT (US: market closed or not in fetch window)",
+    "0700.HK (HK: market closed or not in fetch window)"
+  ],
+  "per_symbol": {
+    "518880": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-25T00:10:53.365801+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-25/quotes/518880.json"
+    },
+    "3441.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366322+08:00",
+      "quote_date": null
+    },
+    "9992.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366330+08:00",
+      "quote_date": null
+    },
+    "1548.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366334+08:00",
+      "quote_date": null
+    },
+    "NOK": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366340+08:00",
+      "quote_date": null
+    },
+    "SGOV": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366343+08:00",
+      "quote_date": null
+    },
+    "TSLA": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:53.366347+08:00",
+      "quote_date": null
+    },
+    "SIVE.ST": {
+      "status": "ok",
+      "source": "yfinance",
+      "fetched_at": "2026-12-25T00:10:54.363735+08:00",
+      "quote_date": "2026-12-23",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-25/quotes/SIVE.ST.json"
+    },
+    "LRCX": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364139+08:00",
+      "quote_date": null
+    },
+    "SCHD": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364145+08:00",
+      "quote_date": null
+    },
+    "AVGO": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364148+08:00",
+      "quote_date": null
+    },
+    "JEPQ": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364151+08:00",
+      "quote_date": null
+    },
+    "INTC": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364153+08:00",
+      "quote_date": null
+    },
+    "GOOGL": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364156+08:00",
+      "quote_date": null
+    },
+    "MSFT": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364158+08:00",
+      "quote_date": null
+    },
+    "META": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364160+08:00",
+      "quote_date": null
+    },
+    "AMZN": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364162+08:00",
+      "quote_date": null
+    },
+    "LITE": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364164+08:00",
+      "quote_date": null
+    },
+    "MRVL": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364166+08:00",
+      "quote_date": null
+    },
+    "S": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364168+08:00",
+      "quote_date": null
+    },
+    "NTSK": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364170+08:00",
+      "quote_date": null
+    },
+    "SPCX": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364172+08:00",
+      "quote_date": null
+    },
+    "SMH": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364175+08:00",
+      "quote_date": null
+    },
+    "XLP": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364177+08:00",
+      "quote_date": null
+    },
+    "PANW": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364179+08:00",
+      "quote_date": null
+    },
+    "VRT": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:54.364181+08:00",
+      "quote_date": null
+    },
+    "515650": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-25T00:10:55.092377+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-25/quotes/515650.json"
+    },
+    "0700.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-25",
+      "source": null,
+      "fetched_at": "2026-12-25T00:10:55.092889+08:00",
+      "quote_date": null
+    }
+  },
+  "source_health": {
+    "tencent": {
+      "success_rate": "100%",
+      "ok": 2,
+      "failed": 0,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 240
+    },
+    "yfinance": {
+      "success_rate": "100%",
+      "ok": 1,
+      "failed": 0,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 66
+    }
+  }
+}
