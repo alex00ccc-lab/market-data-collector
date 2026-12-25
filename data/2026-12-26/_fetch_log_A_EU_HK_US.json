@@ -1,0 +1,239 @@
+{
+  "run_at": "2026-12-26T00:16:51.935478+08:00",
+  "date": "2026-12-26",
+  "symbols_attempted": 28,
+  "symbols_succeeded": 0,
+  "symbols_stale": 0,
+  "symbols_skipped": 28,
+  "symbols_failed": [],
+  "errors": [],
+  "skipped": [
+    "518880 (A: market closed or not in fetch window)",
+    "3441.HK (HK: market closed or not in fetch window)",
+    "9992.HK (HK: market closed or not in fetch window)",
+    "1548.HK (HK: market closed or not in fetch window)",
+    "NOK (US: market closed or not in fetch window)",
+    "SGOV (US: market closed or not in fetch window)",
+    "TSLA (US: market closed or not in fetch window)",
+    "SIVE.ST (EU: market closed or not in fetch window)",
+    "LRCX (US: market closed or not in fetch window)",
+    "SCHD (US: market closed or not in fetch window)",
+    "AVGO (US: market closed or not in fetch window)",
+    "JEPQ (US: market closed or not in fetch window)",
+    "INTC (US: market closed or not in fetch window)",
+    "GOOGL (US: market closed or not in fetch window)",
+    "MSFT (US: market closed or not in fetch window)",
+    "META (US: market closed or not in fetch window)",
+    "AMZN (US: market closed or not in fetch window)",
+    "LITE (US: market closed or not in fetch window)",
+    "MRVL (US: market closed or not in fetch window)",
+    "S (US: market closed or not in fetch window)",
+    "NTSK (US: market closed or not in fetch window)",
+    "SPCX (US: market closed or not in fetch window)",
+    "SMH (US: market closed or not in fetch window)",
+    "XLP (US: market closed or not in fetch window)",
+    "PANW (US: market closed or not in fetch window)",
+    "VRT (US: market closed or not in fetch window)",
+    "515650 (A: market closed or not in fetch window)",
+    "0700.HK (HK: market closed or not in fetch window)"
+  ],
+  "per_symbol": {
+    "518880": {
+      "status": "skipped",
+      "reason": "A market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536631+08:00",
+      "quote_date": null
+    },
+    "3441.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536641+08:00",
+      "quote_date": null
+    },
+    "9992.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536645+08:00",
+      "quote_date": null
+    },
+    "1548.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536662+08:00",
+      "quote_date": null
+    },
+    "NOK": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536675+08:00",
+      "quote_date": null
+    },
+    "SGOV": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536681+08:00",
+      "quote_date": null
+    },
+    "TSLA": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536686+08:00",
+      "quote_date": null
+    },
+    "SIVE.ST": {
+      "status": "skipped",
+      "reason": "EU market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536699+08:00",
+      "quote_date": null
+    },
+    "LRCX": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536706+08:00",
+      "quote_date": null
+    },
+    "SCHD": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536710+08:00",
+      "quote_date": null
+    },
+    "AVGO": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536715+08:00",
+      "quote_date": null
+    },
+    "JEPQ": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536720+08:00",
+      "quote_date": null
+    },
+    "INTC": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536727+08:00",
+      "quote_date": null
+    },
+    "GOOGL": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536734+08:00",
+      "quote_date": null
+    },
+    "MSFT": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536738+08:00",
+      "quote_date": null
+    },
+    "META": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536743+08:00",
+      "quote_date": null
+    },
+    "AMZN": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536747+08:00",
+      "quote_date": null
+    },
+    "LITE": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536749+08:00",
+      "quote_date": null
+    },
+    "MRVL": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536752+08:00",
+      "quote_date": null
+    },
+    "S": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536754+08:00",
+      "quote_date": null
+    },
+    "NTSK": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536757+08:00",
+      "quote_date": null
+    },
+    "SPCX": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536759+08:00",
+      "quote_date": null
+    },
+    "SMH": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536762+08:00",
+      "quote_date": null
+    },
+    "XLP": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536765+08:00",
+      "quote_date": null
+    },
+    "PANW": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536767+08:00",
+      "quote_date": null
+    },
+    "VRT": {
+      "status": "skipped",
+      "reason": "US market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536770+08:00",
+      "quote_date": null
+    },
+    "515650": {
+      "status": "skipped",
+      "reason": "A market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536771+08:00",
+      "quote_date": null
+    },
+    "0700.HK": {
+      "status": "skipped",
+      "reason": "HK market closed (holiday/weekend) on 2026-12-26",
+      "source": null,
+      "fetched_at": "2026-12-26T00:16:46.536775+08:00",
+      "quote_date": null
+    }
+  },
+  "source_health": {}
+}
