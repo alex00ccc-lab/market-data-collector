@@ -526,30 +526,60 @@ def fetch_all(today: Optional[date] = None, force: bool = False,
 
         if kline:
             out_path = quotes_dir / f"{sym}.json"
-            fetched_at = datetime.now(TZ_BEIJING).isoformat()
-            quote_date = None
-            try:
-                for e in kline:
-                    if isinstance(e, dict):
-                        if "source" not in e:
-                            e["source"] = e.get("source", "yfinance")
-                        if "timestamp" not in e:
-                            e["timestamp"] = fetched_at
-                        # Track the LATEST bar date (not first — was a bug)
-                        if e.get("date"):
-                            quote_date = e.get("date")
-            except Exception:
-                pass
+            fetched_dt = datetime.now(TZ_BEIJING)
+            fetched_at = fetched_dt.isoformat()
+
+            # Step 1: 时间戳注入（source / timestamp 补齐）
+            for e in kline:
+                if isinstance(e, dict):
+                    if "source" not in e:
+                        e["source"] = e.get("source", "yfinance")
+                    if "timestamp" not in e:
+                        e["timestamp"] = fetched_at
+
+            # Step 2: 未收盘当日 bar 过滤（timestamp 注入后、quote_date 计算前）
+            filtered = []
+            dropped_dates = []
+            for e in kline:
+                if not isinstance(e, dict):
+                    continue
+                ds = str(e.get("date", ""))[:10]
+                try:
+                    bar_date = date.fromisoformat(ds)
+                except ValueError:
+                    dropped_dates.append(ds or "<bad-date>")
+                    continue
+                if not cal.is_bar_finalized(market, bar_date, fetched_dt):
+                    dropped_dates.append(ds)
+                    continue
+                filtered.append(e)
+            if dropped_dates:
+                logger.info("  %s (%s): dropped %d intraday/unfinished bars [%s] (fetched_at=%s)",
+                            sym, market, len(dropped_dates), ", ".join(sorted(set(dropped_dates))), fetched_at)
+
+            # Step 3: 过滤后为空 → 不写空 JSON，标 skipped
+            if not filtered:
+                per_symbol[sym] = {
+                    "status": "skipped",
+                    "reason": "empty_after_intraday_filter",
+                    "source": None,
+                    "fetched_at": fetched_at,
+                    "quote_date": None,
+                }
+                continue
+
+            dates = [str(e.get("date", ""))[:10] for e in filtered if isinstance(e, dict) and e.get("date")]
+            quote_date = max(dates) if dates else None
 
             out_path.write_text(
-                json.dumps(kline, ensure_ascii=False, default=str),
+                json.dumps(filtered, ensure_ascii=False, default=str),
                 encoding="utf-8",
             )
             fetched[sym] = str(out_path)
-            source = kline[0].get("source") if isinstance(kline, list) and kline and isinstance(kline[0], dict) else "unknown"
+            source = filtered[0].get("source") if isinstance(filtered, list) and filtered and isinstance(filtered[0], dict) else "unknown"
 
             # Detect stale data (e.g. Alpha Vantage returning months-old data)
-            is_stale = any(e.get("stale") for e in kline if isinstance(e, dict))
+            is_stale = any(e.get("stale") for e in filtered if isinstance(e, dict))
             status = "stale" if is_stale else "ok"
 
             per_symbol[sym] = {
@@ -561,9 +591,9 @@ def fetch_all(today: Optional[date] = None, force: bool = False,
             }
             if is_stale:
                 logger.warning("  %s: %d bars saved (source=%s, STALE — latest=%s)",
-                             sym, len(kline), source, quote_date)
+                             sym, len(filtered), source, quote_date)
             else:
-                logger.info("  %s: %d bars saved (source=%s)", sym, len(kline), source)
+                logger.info("  %s: %d bars saved (source=%s)", sym, len(filtered), source)
         else:
             priority = mgr.get_priority(market)
             # C7: 追加各源失败原因(限流/断连/依赖缺失),而非笼统"all failed"

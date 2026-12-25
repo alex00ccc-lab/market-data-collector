@@ -101,6 +101,17 @@ HK_HOLIDAYS_2026 = {
     "2026-12-25",   # Christmas
 }
 
+# HK half-day sessions (close 12:00 BJT) — year-keyed for forward extension.
+# Sources: HKEX official calendar (Lunar New Year's Eve / Christmas Eve / New Year's Eve).
+HK_HALF_DAYS: dict[int, set[str]] = {
+    2026: {
+        "2026-02-16",  # Lunar New Year's Eve (Mon)
+        "2026-12-24",  # Christmas Eve (Thu)
+        "2026-12-31",  # New Year's Eve (Thu)
+    },
+}
+HK_HALF_DAYS_2026 = HK_HALF_DAYS[2026]  # 兼容别名（向后兼容旧引用）
+
 # Japan (TSE) market holidays 2026
 JP_HOLIDAYS_2026 = {
     "2026-01-01", "2026-01-02",   # New Year's
@@ -218,6 +229,9 @@ class TradingCalendar:
             now = datetime.now(TZ_BEIJING)
 
         close_hour = {"A": 15, "HK": 16, "US": 5, "JP": 14, "EU": 5}.get(market, 15)  # JP: 15:00 JST = 14:00 BJT; EU closes overnight (~00:30 BJT) → treated like US
+        # 半日市：港股圣诞前夕/元旦前夕/除夕 12:00 BJT 收盘，切换 close_hour=12（正常日逐位不变）
+        if self.is_half_day(market, now.date()):
+            close_hour = 12
         current_hour = now.hour + now.minute / 60.0
 
         if current_hour < close_hour:
@@ -246,6 +260,46 @@ class TradingCalendar:
         else:
             ref = d if label != "pre_close" else d - timedelta(days=1)
         return self.last_trading_day(market, ref)
+
+    def is_half_day(self, market: str, d: Optional[date] = None) -> bool:
+        """是否半日市（当前仅 HK 覆盖 2026 及后续年份；非 HK 恒 False）。"""
+        if d is None:
+            d = datetime.now(TZ_BEIJING).date()
+        if market != "HK":
+            return False
+        return d.isoformat() in HK_HALF_DAYS.get(d.year, set())
+
+    def finalized_close_hour(self, market: str, d: date) -> float:
+        """「已定稿」收盘时刻（BJT 小数小时），含收市竞价与结算缓冲。
+
+        与 ``in_fetch_window`` 的粗触发时刻（15/16）解耦：本方法仅用于判断一条已采集
+        bar 是否已完成当日收盘（避免把午盘/竞价期 bar 当作定稿日 K）。
+        """
+        if market == "HK":
+            return 12.25 if self.is_half_day(market, d) else 16.25  # 12:15 / 16:15 BJT
+        if market == "A":
+            return 15.1   # 15:06 BJT，覆盖 15:00 集合竞价结算
+        if market == "JP":
+            return 14.5   # 14:30 BJT = 15:30 JST，覆盖东证延时收盘
+        return 5.0        # US/EU 隔夜收盘，次日 05:00 BJT 边界（冬/夏令时统一近似）
+
+    def is_bar_finalized(self, market: str, bar_date: date, observed_at: datetime) -> bool:
+        """判断 ``bar_date`` 在 ``observed_at`` 采集时刻是否已定稿（含竞价缓冲）。
+
+        ``observed_at`` 统一折算 aware ``TZ_BEIJING``（naive 按 ``TZ_BEIJING`` 解释），
+        以 BJT 墙钟与 ``finalized_close_hour`` 比较，返回 ``bar_date <= 最近已定稿交易日``。
+        """
+        if observed_at.tzinfo is None:
+            obs_bjt = observed_at.replace(tzinfo=TZ_BEIJING)
+        else:
+            obs_bjt = observed_at.astimezone(TZ_BEIJING)
+        obs_hour = obs_bjt.hour + obs_bjt.minute / 60.0 + obs_bjt.second / 3600.0
+        if market in ("US", "EU"):
+            ref = obs_bjt.date() - timedelta(days=1) if obs_hour >= 5.0 else obs_bjt.date() - timedelta(days=2)
+        else:
+            close_h = self.finalized_close_hour(market, obs_bjt.date())
+            ref = obs_bjt.date() if obs_hour >= close_h else obs_bjt.date() - timedelta(days=1)
+        return bar_date <= self.last_trading_day(market, ref)
 
 
 # ============================================================================
