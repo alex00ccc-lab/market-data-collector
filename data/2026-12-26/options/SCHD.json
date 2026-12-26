@@ -1,0 +1,17 @@
+{
+  "symbol": "SCHD",
+  "date": "2026-12-26",
+  "underlying_price": 34.51,
+  "max_pain": 33.33,
+  "call_wall": 36.67,
+  "call_wall_oi": 6892,
+  "put_wall": 33.33,
+  "put_wall_oi": 3878,
+  "atm_iv": 0.1084,
+  "hv_20d": 0.1693,
+  "iv_hv_gap": -0.0609,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:01:57.673583+08:00"
+}

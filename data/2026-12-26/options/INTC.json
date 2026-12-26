@@ -1,0 +1,17 @@
+{
+  "symbol": "INTC",
+  "date": "2026-12-26",
+  "underlying_price": 58.0,
+  "max_pain": 57.5,
+  "call_wall": 70,
+  "call_wall_oi": 58168,
+  "put_wall": 20,
+  "put_wall_oi": 76917,
+  "atm_iv": 0.6007,
+  "hv_20d": 0.7313,
+  "iv_hv_gap": -0.1306,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:01:58.913920+08:00"
+}

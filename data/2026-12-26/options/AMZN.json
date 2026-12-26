@@ -1,0 +1,17 @@
+{
+  "symbol": "AMZN",
+  "date": "2026-12-26",
+  "underlying_price": 273.24,
+  "max_pain": 240,
+  "call_wall": 300,
+  "call_wall_oi": 83579,
+  "put_wall": 200,
+  "put_wall_oi": 26891,
+  "atm_iv": 0.2713,
+  "hv_20d": 0.3007,
+  "iv_hv_gap": -0.0293,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:02:01.988909+08:00"
+}

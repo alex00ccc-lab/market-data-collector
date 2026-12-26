@@ -1,0 +1,17 @@
+{
+  "symbol": "SMH",
+  "date": "2026-12-26",
+  "underlying_price": 451.68,
+  "max_pain": 485,
+  "call_wall": 650,
+  "call_wall_oi": 14478,
+  "put_wall": 400,
+  "put_wall_oi": 46108,
+  "atm_iv": 0.3913,
+  "hv_20d": 0.6137,
+  "iv_hv_gap": -0.2224,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:02:06.414796+08:00"
+}

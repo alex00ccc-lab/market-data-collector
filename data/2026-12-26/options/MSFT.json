@@ -1,0 +1,17 @@
+{
+  "symbol": "MSFT",
+  "date": "2026-12-26",
+  "underlying_price": 460.21,
+  "max_pain": 450,
+  "call_wall": 625,
+  "call_wall_oi": 52991,
+  "put_wall": 450,
+  "put_wall_oi": 18086,
+  "atm_iv": 0.2757,
+  "hv_20d": 0.379,
+  "iv_hv_gap": -0.1033,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:02:00.258750+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "JEPQ",
+  "date": "2026-12-26",
+  "underlying_price": 55.4,
+  "max_pain": 55,
+  "call_wall": 66,
+  "call_wall_oi": 3442,
+  "put_wall": 54,
+  "put_wall_oi": 1227,
+  "atm_iv": 0.1386,
+  "hv_20d": 0.2358,
+  "iv_hv_gap": -0.0972,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:01:58.612727+08:00"
+}

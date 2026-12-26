@@ -1,0 +1,17 @@
+{
+  "symbol": "NOK",
+  "date": "2026-12-26",
+  "underlying_price": 8.29,
+  "max_pain": 9,
+  "call_wall": 20,
+  "call_wall_oi": 115405,
+  "put_wall": 10,
+  "put_wall_oi": 41290,
+  "atm_iv": 0.4567,
+  "hv_20d": 0.4695,
+  "iv_hv_gap": -0.0128,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:01:55.962085+08:00"
+}

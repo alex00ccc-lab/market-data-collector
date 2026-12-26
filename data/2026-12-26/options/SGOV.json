@@ -1,0 +1,17 @@
+{
+  "symbol": "SGOV",
+  "date": "2026-12-26",
+  "underlying_price": 100.33,
+  "max_pain": 93,
+  "call_wall": 93,
+  "call_wall_oi": 1303,
+  "put_wall": 100,
+  "put_wall_oi": 530,
+  "atm_iv": 0.0539,
+  "hv_20d": 0.0155,
+  "iv_hv_gap": 0.0384,
+  "expiration": "2027-01-16",
+  "dte": 23,
+  "source": "marketdata.app",
+  "timestamp": "2026-12-26T13:01:56.216264+08:00"
+}
