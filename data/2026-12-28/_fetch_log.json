@@ -1,0 +1,256 @@
+{
+  "run_at": "2026-12-28T13:01:53.773196+08:00",
+  "date": "2026-12-28",
+  "symbols_attempted": 28,
+  "symbols_succeeded": 20,
+  "symbols_stale": 8,
+  "symbols_skipped": 0,
+  "symbols_failed": [],
+  "errors": [],
+  "skipped": [],
+  "per_symbol": {
+    "518880": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:00:52.771287+08:00",
+      "quote_date": "2026-12-25",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/518880.json"
+    },
+    "3441.HK": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:00:53.508247+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/3441.HK.json"
+    },
+    "9992.HK": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:00:54.402457+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/9992.HK.json"
+    },
+    "1548.HK": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:00:55.117873+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/1548.HK.json"
+    },
+    "NOK": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:00:55.263183+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/NOK.json"
+    },
+    "SGOV": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:00:56.333540+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/SGOV.json"
+    },
+    "TSLA": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:00:57.440557+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/TSLA.json"
+    },
+    "SIVE.ST": {
+      "status": "ok",
+      "source": "yfinance",
+      "fetched_at": "2026-12-28T13:00:58.533287+08:00",
+      "quote_date": "2026-12-23",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/SIVE.ST.json"
+    },
+    "LRCX": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:00:58.674919+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/LRCX.json"
+    },
+    "SCHD": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:00:59.748857+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/SCHD.json"
+    },
+    "AVGO": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:00.882757+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/AVGO.json"
+    },
+    "JEPQ": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:01.968122+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/JEPQ.json"
+    },
+    "INTC": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:03.060128+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/INTC.json"
+    },
+    "GOOGL": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:04.152788+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/GOOGL.json"
+    },
+    "MSFT": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:05.255096+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/MSFT.json"
+    },
+    "META": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:06.351485+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/META.json"
+    },
+    "AMZN": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:07.501623+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/AMZN.json"
+    },
+    "LITE": {
+      "status": "ok",
+      "source": "twelvedata",
+      "fetched_at": "2026-12-28T13:01:08.551778+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/LITE.json"
+    },
+    "MRVL": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:09.945965+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/MRVL.json"
+    },
+    "S": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:11.103080+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/S.json"
+    },
+    "NTSK": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:12.184392+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/NTSK.json"
+    },
+    "SPCX": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:13.258441+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/SPCX.json"
+    },
+    "SMH": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:14.334122+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/SMH.json"
+    },
+    "XLP": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:15.513547+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/XLP.json"
+    },
+    "PANW": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:16.578385+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/PANW.json"
+    },
+    "VRT": {
+      "status": "stale",
+      "source": "alpha_vantage",
+      "fetched_at": "2026-12-28T13:01:17.661904+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/VRT.json"
+    },
+    "515650": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:01:18.880456+08:00",
+      "quote_date": "2026-12-25",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/515650.json"
+    },
+    "0700.HK": {
+      "status": "ok",
+      "source": "tencent",
+      "fetched_at": "2026-12-28T13:01:19.806118+08:00",
+      "quote_date": "2026-12-24",
+      "path": "/home/runner/work/market-data-collector/market-data-collector/data/2026-12-28/quotes/0700.HK.json"
+    }
+  },
+  "source_health": {
+    "alpha_vantage": {
+      "success_rate": "8%",
+      "ok": 2,
+      "failed": 15,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 8,
+      "bars_fetched": 860
+    },
+    "finnhub": {
+      "success_rate": "0%",
+      "ok": 0,
+      "failed": 25,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 0
+    },
+    "tencent": {
+      "success_rate": "100%",
+      "ok": 6,
+      "failed": 0,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 726
+    },
+    "twelvedata": {
+      "success_rate": "34%",
+      "ok": 13,
+      "failed": 25,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 1560
+    },
+    "yfinance": {
+      "success_rate": "100%",
+      "ok": 16,
+      "failed": 0,
+      "geo_blocked": 0,
+      "unavailable": 0,
+      "stale": 0,
+      "bars_fetched": 378
+    }
+  }
+}

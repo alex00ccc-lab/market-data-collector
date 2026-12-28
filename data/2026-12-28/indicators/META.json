@@ -1,0 +1,95 @@
+{
+  "symbol": "META",
+  "date": "2026-12-24",
+  "close": 736.89001,
+  "atr_14": 23.2175,
+  "hv_20d": 0.3666,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 726.82,
+    "ma10": 702.0,
+    "ma20": 672.08,
+    "ma60": 663.06,
+    "alignment": "bullish"
+  },
+  "rsi": {
+    "value": 78.3,
+    "signal": "overbought"
+  },
+  "macd": {
+    "diff": 25.2282,
+    "dea": 15.4885,
+    "histogram": 19.4794,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 63.7,
+    "d": 54.6,
+    "j": 82.0,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 745.94,
+    "middle": 672.08,
+    "lower": 598.22,
+    "bandwidth": 22.0,
+    "position": 0.94,
+    "signal": "upper_band"
+  },
+  "volume": {
+    "ratio": 0.4,
+    "signal": "shrink"
+  },
+  "fibonacci": {
+    "high": 771.27,
+    "low": 558.68,
+    "0.0%": 771.27,
+    "23.6%": 721.1,
+    "38.2%": 690.06,
+    "50.0%": 664.98,
+    "61.8%": 639.89,
+    "78.6%": 604.17,
+    "100.0%": 558.68
+  },
+  "trend_strength": "多头",
+  "supports": [
+    560.84,
+    605.08,
+    625.7
+  ],
+  "resistances": [
+    641.69,
+    762.5,
+    777.59
+  ],
+  "risk_flags": [
+    "RSI超买",
+    "缩量警示"
+  ],
+  "frame": {
+    "avg_dollar_volume": 9445567239.53,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 3,
+    "neutral": 1,
+    "bearish": 1,
+    "overall": "mildly_bullish",
+    "five_q": {
+      "trend": "bullish",
+      "position": "bearish",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 646.9533,
+    "avwap_60d": 652.6901,
+    "anchor_idx": 96,
+    "anchor_date": "2026-11-20"
+  }
+}
