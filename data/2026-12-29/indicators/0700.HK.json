@@ -1,0 +1,92 @@
+{
+  "symbol": "0700.HK",
+  "date": "2026-12-28",
+  "close": 351.8,
+  "atr_14": 10.7011,
+  "hv_20d": 0.2949,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 353.08,
+    "ma10": 348.74,
+    "ma20": 347.53,
+    "ma60": 378.38,
+    "alignment": "bullish"
+  },
+  "rsi": {
+    "value": 59.2,
+    "signal": "bullish"
+  },
+  "macd": {
+    "diff": -4.4828,
+    "dea": -8.0393,
+    "histogram": 7.113,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 48.9,
+    "d": 49.6,
+    "j": 47.4,
+    "signal": "bearish"
+  },
+  "bollinger": {
+    "upper": 360.8,
+    "middle": 347.53,
+    "lower": 334.26,
+    "bandwidth": 7.6,
+    "position": 0.66,
+    "signal": "above_middle"
+  },
+  "volume": {
+    "ratio": 0.7,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 431.2,
+    "low": 333.0,
+    "0.0%": 431.2,
+    "23.6%": 408.02,
+    "38.2%": 393.69,
+    "50.0%": 382.1,
+    "61.8%": 370.51,
+    "78.6%": 354.01,
+    "100.0%": 333.0
+  },
+  "trend_strength": "多头",
+  "supports": [
+    334.4,
+    337.4,
+    341.0
+  ],
+  "resistances": [
+    351.2,
+    359.2,
+    430.4
+  ],
+  "risk_flags": [],
+  "frame": {
+    "avg_dollar_volume": 6973707444.51,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 3,
+    "neutral": 1,
+    "bearish": 1,
+    "overall": "mildly_bullish",
+    "five_q": {
+      "trend": "bullish",
+      "position": "bearish",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 416.5899,
+    "avwap_60d": 347.7261,
+    "anchor_idx": 104,
+    "anchor_date": "2026-12-04"
+  }
+}
