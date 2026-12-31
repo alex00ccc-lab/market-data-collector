@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "regime": "NEUTRAL",
-  "regime_label": "中性",
-  "regime_light": "🟡",
+  "regime": "STABLE",
+  "regime_label": "稳",
+  "regime_light": "🟢",
   "forces": {
     "leverage": {
       "metrics": {
@@ -13,9 +13,9 @@
           "watch": "利差健康；若跌破 -0.20 → 🔴"
         },
         "BAMLH0A0HYM2": {
-          "value": 3.51,
+          "value": 3.56,
           "light": "🟢",
-          "trend": "tightening",
+          "trend": "widening",
           "watch": "若升破 5.50 → 🔴，停新增 CSP"
         }
       },
@@ -30,13 +30,13 @@
           "watch": "缩表是否加速（4 周趋势；连续 0 周下降）"
         },
         "SOFR": {
-          "value": 4.21,
-          "light": "🟡",
-          "trend": "rising",
-          "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 +6bp"
+          "value": 4.2,
+          "light": "🟢",
+          "trend": "stable",
+          "watch": "若跳升 > 近期中位数+20bp → 🔴（回购压力）；当前偏离 +3bp"
         }
       },
-      "light": "🟡"
+      "light": "🟢"
     },
     "expectations": {
       "metrics": {
@@ -64,5 +64,5 @@
     "Brent": 87.27
   },
   "source": "fred",
-  "timestamp": "2026-12-31T13:17:45.666225+08:00"
+  "timestamp": "2027-01-01T01:00:44.325967+08:00"
 }
