@@ -1,0 +1,95 @@
+{
+  "symbol": "NTSK",
+  "date": "2026-12-31",
+  "close": 43.72,
+  "atr_14": 2.4567,
+  "hv_20d": 1.2176,
+  "currency": "",
+  "skeleton": false,
+  "ma": {
+    "ma5": 42.1,
+    "ma10": 40.25,
+    "ma20": 37.67,
+    "ma60": 27.93,
+    "alignment": "bullish"
+  },
+  "rsi": {
+    "value": 79.0,
+    "signal": "overbought"
+  },
+  "macd": {
+    "diff": 3.9839,
+    "dea": 3.583,
+    "histogram": 0.8018,
+    "signal": "golden_cross"
+  },
+  "kdj": {
+    "k": 60.1,
+    "d": 53.4,
+    "j": 73.5,
+    "signal": "bullish"
+  },
+  "bollinger": {
+    "upper": 44.21,
+    "middle": 37.67,
+    "lower": 31.13,
+    "bandwidth": 34.7,
+    "position": 0.96,
+    "signal": "upper_band"
+  },
+  "volume": {
+    "ratio": 1.1,
+    "signal": "normal"
+  },
+  "fibonacci": {
+    "high": 45.37,
+    "low": 18.41,
+    "0.0%": 45.37,
+    "23.6%": 39.01,
+    "38.2%": 35.07,
+    "50.0%": 31.89,
+    "61.8%": 28.71,
+    "78.6%": 24.18,
+    "100.0%": 18.41
+  },
+  "trend_strength": "多头",
+  "supports": [
+    20.85,
+    21.3,
+    32.81
+  ],
+  "resistances": [
+    21.15,
+    26.52,
+    37.21
+  ],
+  "risk_flags": [
+    "RSI超买",
+    "触及布林上轨"
+  ],
+  "frame": {
+    "avg_dollar_volume": 480408268.91,
+    "pe_percentile_5y": null,
+    "sector_momentum_30d": 0.0,
+    "sector_ma_disparity": 0.0
+  },
+  "resonance": {
+    "bullish": 3,
+    "neutral": 1,
+    "bearish": 1,
+    "overall": "mildly_bullish",
+    "five_q": {
+      "trend": "bullish",
+      "position": "bearish",
+      "structure": "bullish",
+      "volume": "neutral",
+      "momentum": "bullish"
+    }
+  },
+  "vwap": {
+    "intraday": 25.6196,
+    "avwap_60d": 30.7553,
+    "anchor_idx": 47,
+    "anchor_date": "2026-10-16"
+  }
+}
