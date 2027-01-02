@@ -1,0 +1,17 @@
+{
+  "symbol": "AVGO",
+  "date": "2027-01-02",
+  "underlying_price": 386.85,
+  "max_pain": 350,
+  "call_wall": 500,
+  "call_wall_oi": 22358,
+  "put_wall": 250,
+  "put_wall_oi": 16741,
+  "atm_iv": 0.4284,
+  "hv_20d": 0.5599,
+  "iv_hv_gap": -0.1316,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:42.197420+08:00"
+}

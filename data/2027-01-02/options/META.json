@@ -1,0 +1,17 @@
+{
+  "symbol": "META",
+  "date": "2027-01-02",
+  "underlying_price": 703.13,
+  "max_pain": 635,
+  "call_wall": 750,
+  "call_wall_oi": 65308,
+  "put_wall": 520,
+  "put_wall_oi": 11159,
+  "atm_iv": 0.3488,
+  "hv_20d": 0.3852,
+  "iv_hv_gap": -0.0365,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:45.800426+08:00"
+}

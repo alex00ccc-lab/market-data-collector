@@ -1,0 +1,17 @@
+{
+  "symbol": "TSLA",
+  "date": "2027-01-02",
+  "underlying_price": 389.99,
+  "max_pain": 360,
+  "call_wall": 960,
+  "call_wall_oi": 114165,
+  "put_wall": 300,
+  "put_wall_oi": 23433,
+  "atm_iv": 0.4127,
+  "hv_20d": 0.516,
+  "iv_hv_gap": -0.1033,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:40.065167+08:00"
+}

@@ -1,0 +1,17 @@
+{
+  "symbol": "VRT",
+  "date": "2027-01-02",
+  "underlying_price": 176.13,
+  "max_pain": 185,
+  "call_wall": 230,
+  "call_wall_oi": 19347,
+  "put_wall": 180,
+  "put_wall_oi": 8853,
+  "atm_iv": 0.6103,
+  "hv_20d": 0.7006,
+  "iv_hv_gap": -0.0903,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:53.767569+08:00"
+}

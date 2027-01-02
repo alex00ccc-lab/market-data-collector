@@ -1,0 +1,17 @@
+{
+  "symbol": "S",
+  "date": "2027-01-02",
+  "underlying_price": 39.29,
+  "max_pain": 15,
+  "call_wall": 15,
+  "call_wall_oi": 13679,
+  "put_wall": 15,
+  "put_wall_oi": 2533,
+  "atm_iv": 0.6581,
+  "hv_20d": 0.7732,
+  "iv_hv_gap": -0.1152,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:48.944416+08:00"
+}

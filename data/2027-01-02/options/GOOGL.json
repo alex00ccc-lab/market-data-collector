@@ -1,0 +1,17 @@
+{
+  "symbol": "GOOGL",
+  "date": "2027-01-02",
+  "underlying_price": 281.25,
+  "max_pain": 280,
+  "call_wall": 300,
+  "call_wall_oi": 89699,
+  "put_wall": 225,
+  "put_wall_oi": 78019,
+  "atm_iv": 0.3345,
+  "hv_20d": 0.2996,
+  "iv_hv_gap": 0.0349,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:44.111333+08:00"
+}

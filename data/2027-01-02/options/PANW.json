@@ -1,0 +1,17 @@
+{
+  "symbol": "PANW",
+  "date": "2027-01-02",
+  "underlying_price": 514.17,
+  "max_pain": 295,
+  "call_wall": 200,
+  "call_wall_oi": 6610,
+  "put_wall": 200,
+  "put_wall_oi": 7391,
+  "atm_iv": 0.5096,
+  "hv_20d": 0.5817,
+  "iv_hv_gap": -0.0721,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:53.202577+08:00"
+}

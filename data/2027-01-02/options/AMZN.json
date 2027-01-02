@@ -1,0 +1,17 @@
+{
+  "symbol": "AMZN",
+  "date": "2027-01-02",
+  "underlying_price": 270.02,
+  "max_pain": 240,
+  "call_wall": 300,
+  "call_wall_oi": 85129,
+  "put_wall": 220,
+  "put_wall_oi": 26887,
+  "atm_iv": 0.2982,
+  "hv_20d": 0.2352,
+  "iv_hv_gap": 0.063,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:47.096933+08:00"
+}

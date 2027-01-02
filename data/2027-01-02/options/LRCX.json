@@ -1,0 +1,17 @@
+{
+  "symbol": "LRCX",
+  "date": "2027-01-02",
+  "underlying_price": 172.29,
+  "max_pain": 170,
+  "call_wall": 220,
+  "call_wall_oi": 5836,
+  "put_wall": 230,
+  "put_wall_oi": 4580,
+  "atm_iv": 0.6558,
+  "hv_20d": 0.7003,
+  "iv_hv_gap": -0.0445,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:40.682696+08:00"
+}

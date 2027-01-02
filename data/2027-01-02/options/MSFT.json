@@ -1,0 +1,17 @@
+{
+  "symbol": "MSFT",
+  "date": "2027-01-02",
+  "underlying_price": 457.31,
+  "max_pain": 450,
+  "call_wall": 625,
+  "call_wall_oi": 52991,
+  "put_wall": 450,
+  "put_wall_oi": 17913,
+  "atm_iv": 0.3079,
+  "hv_20d": 0.3725,
+  "iv_hv_gap": -0.0646,
+  "expiration": "2027-01-16",
+  "dte": 16,
+  "source": "marketdata.app",
+  "timestamp": "2027-01-02T13:19:45.028219+08:00"
+}
